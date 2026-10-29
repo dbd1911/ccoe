@@ -5,29 +5,29 @@
     {
       "reportingDate": "2026-10-29",
       "portfolio": {
-        "activeSystems": null,
-        "currentAuthorizations": null,
-        "expiredAuthorizations": null,
+        "activeSystems": 80,
+        "currentAuthorizations": 80,
+        "expiredAuthorizations": 0,
         "assessmentQueue": null,
-        "highRiskSystems": null,
+        "highRiskSystems": 0,
         "authorizationDatesComplete": false
       },
       "poam": {
-        "totalOpen": null,
-        "overdue": null,
-        "dueWithin30Days": null,
+        "totalOpen": 2000,
+        "overdue": 20,
+        "dueWithin30Days": 10,
         "systemCountsComplete": false,
         "bySeverity": {
-          "CAT I": null,
-          "CAT II": null,
-          "CAT III": null
+          "CAT I": 500,
+          "CAT II": 1000,
+          "CAT III": 500
         }
       },
       "workforce": {
-        "systemsPerIsso": null,
-        "assessorSaturationPercent": null,
-        "qualified8140Percent": null,
-        "firstPassAcceptancePercent": null
+        "systemsPerIsso": 3,
+        "assessorSaturationPercent": 10,
+        "qualified8140Percent": 90,
+        "firstPassAcceptancePercent": 70
       },
       "systems": []
     }
