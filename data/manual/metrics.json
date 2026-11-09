@@ -7,9 +7,9 @@
       "portfolio": {
         "activeSystems": 80,
         "currentAuthorizations": 80,
-        "expiredAuthorizations": 0,
-        "assessmentQueue": null,
-        "highRiskSystems": 0,
+        "expiredAuthorizations": 5,
+        "assessmentQueue": 3,
+        "highRiskSystems": 1,
         "authorizationDatesComplete": false
       },
       "poam": {
