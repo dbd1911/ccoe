@@ -4,182 +4,180 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
-   "id": "USN-8956-2",
-   "title": "Brotli vulnerability",
-   "published": "2026-10-27",
+   "id": "USN-9027-2",
+   "title": "Linux kernel (FIPS) vulnerabilities",
+   "published": "2026-11-13",
    "cves": [
-    "CVE-2026-111497"
+    "CVE-2026-63940",
+    "CVE-2026-98432",
+    "CVE-2026-74350",
+    "CVE-2025-21656",
+    "CVE-2026-99999"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8956-2"
+   "url": "https://ubuntu.com/security/notices/USN-9027-2"
   },
   {
-   "id": "USN-8957-1",
-   "title": "authd vulnerability",
-   "published": "2026-10-27",
+   "id": "USN-9091-1",
+   "title": "Linux kernel (NVIDIA Tegra) vulnerabilities",
+   "published": "2026-11-13",
    "cves": [
-    "CVE-2026-102631"
+    "CVE-2026-93141",
+    "CVE-2026-80879",
+    "CVE-2026-98687",
+    "CVE-2026-68261",
+    "CVE-2026-99007",
+    "CVE-2026-72414"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8957-1"
+   "url": "https://ubuntu.com/security/notices/USN-9091-1"
   },
   {
-   "id": "USN-8956-1",
-   "title": "Brotli vulnerability",
-   "published": "2026-10-26",
+   "id": "USN-9090-1",
+   "title": "Apache HTTP Server vulnerabilities",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-111497"
+    "CVE-2026-42356",
+    "CVE-2026-119618",
+    "CVE-2026-109163",
+    "CVE-2026-106023",
+    "CVE-2026-42528"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8956-1"
+   "url": "https://ubuntu.com/security/notices/USN-9090-1"
   },
   {
-   "id": "USN-8955-1",
-   "title": "nginx vulnerabilities",
-   "published": "2026-10-26",
+   "id": "USN-9068-1",
+   "title": "Debian-LAN vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-97205",
-    "CVE-2026-97629",
-    "CVE-2026-15176",
-    "CVE-2026-93479",
-    "CVE-2026-95101"
+    "CVE-2019-3467"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8955-1"
+   "url": "https://ubuntu.com/security/notices/USN-9068-1"
   },
   {
-   "id": "USN-8954-1",
-   "title": "zlib vulnerability",
-   "published": "2026-10-22",
+   "id": "USN-9089-1",
+   "title": "x11vnc vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-85091"
+    "CVE-2020-29074"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8954-1"
+   "url": "https://ubuntu.com/security/notices/USN-9089-1"
   },
   {
-   "id": "USN-8953-1",
-   "title": "OpenVPN vulnerability",
-   "published": "2026-10-22",
+   "id": "USN-9088-1",
+   "title": "TigerVNC vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-84790"
+    "CVE-2020-26117"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8953-1"
+   "url": "https://ubuntu.com/security/notices/USN-9088-1"
   },
   {
-   "id": "USN-8952-1",
-   "title": "Tornado vulnerabilities",
-   "published": "2026-10-22",
+   "id": "USN-9087-1",
+   "title": "signing-party vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-103263",
-    "CVE-2024-14029",
-    "CVE-2023-54397",
-    "CVE-2026-91992",
-    "CVE-2026-91990",
-    "CVE-2026-103262"
+    "CVE-2019-11627"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8952-1"
+   "url": "https://ubuntu.com/security/notices/USN-9087-1"
   },
   {
-   "id": "USN-8890-2",
-   "title": "libsoup vulnerabilities",
-   "published": "2026-10-21",
+   "id": "USN-9086-1",
+   "title": "SA-Exim vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-85534",
-    "CVE-2026-85197",
-    "CVE-2026-77014",
-    "CVE-2026-77680",
-    "CVE-2026-5119",
-    "CVE-2026-66339"
+    "CVE-2019-19920"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8890-2"
+   "url": "https://ubuntu.com/security/notices/USN-9086-1"
   },
   {
-   "id": "USN-8951-1",
-   "title": "c-ares vulnerabilities",
-   "published": "2026-10-21",
+   "id": "USN-9085-1",
+   "title": "Ruby OpenID vulnerability",
+   "published": "2026-11-12",
    "cves": [
-    "CVE-2026-69184",
-    "CVE-2020-22217",
-    "CVE-2022-4904",
-    "CVE-2026-69186"
+    "CVE-2019-11027"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-8951-1"
+   "url": "https://ubuntu.com/security/notices/USN-9085-1"
   },
   {
-   "id": "USN-8947-1",
-   "title": "NSS update",
-   "published": "2026-10-21",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-8947-1"
+   "id": "USN-9084-1",
+   "title": "Radicale vulnerability",
+   "published": "2026-11-12",
+   "cves": [
+    "CVE-2017-8342"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9084-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-99208",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: Information disclosure via uninitialized buffer allocation in Intel Xe driver",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99208"
+   "cve": "CVE-2026-110331",
+   "severity": "important",
+   "public_date": "2026-11-13",
+   "description": "abrt: abrt: incomplete CVE-2026-54228/54229 fix — completeness gate bypassed via attacker-supplied count element",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-110331"
   },
   {
-   "cve": "CVE-2026-99188",
+   "cve": "CVE-2026-110330",
    "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: Denial of Service via interrupt storm during system resume in stmmac driver",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99188"
+   "public_date": "2026-11-13",
+   "description": "abrt: abrt: abrt-server trusts client-supplied PID= allowing unprivileged read of other processes' /proc environ",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-110330"
   },
   {
-   "cve": "CVE-2026-99184",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: accel/rocket: Denial of Service via out-of-bounds write during core rebinding",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99184"
-  },
-  {
-   "cve": "CVE-2026-99179",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: Denial of Service via race condition in watch_queue",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99179"
-  },
-  {
-   "cve": "CVE-2026-99178",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: Denial of Service via race condition in KVM asynchronous page fault handling",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99178"
-  },
-  {
-   "cve": "CVE-2026-99176",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: kernel: Denial of Service via improper MMU reset in KVM nested virtualization",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99176"
-  },
-  {
-   "cve": "CVE-2026-99100",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: wifi: p54: validate firmware record lengths",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99100"
-  },
-  {
-   "cve": "CVE-2026-99210",
-   "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: accel/rocket: clear rdev on device init failure",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99210"
-  },
-  {
-   "cve": "CVE-2026-99111",
+   "cve": "CVE-2026-128088",
    "severity": "low",
-   "public_date": "2026-10-28",
-   "description": "kernel: smb: client: fix data corruption with concurrent writes and O_TRUNC",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99111"
+   "public_date": "2026-11-13",
+   "description": "russh: russh: SSH agent lock bypass via unverified state during confirmation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-128088"
   },
   {
-   "cve": "CVE-2026-99200",
+   "cve": "CVE-2026-128087",
+   "severity": "low",
+   "public_date": "2026-11-13",
+   "description": "russh: russh: Information disclosure via premature callback execution prior to host verification",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-128087"
+  },
+  {
+   "cve": "CVE-2026-128086",
    "severity": "moderate",
-   "public_date": "2026-10-28",
-   "description": "kernel: net: hisilicon: hisi_femac: Move setting of netops to fix crash",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-99200"
+   "public_date": "2026-11-13",
+   "description": "go.opentelemetry.io/otel: go.opentelemetry.io/otel/baggage: go.opentelemetry.io/otel/propagation: OpenTelemetry Go: Denial of Service via crafted baggage headers",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-128086"
+  },
+  {
+   "cve": "CVE-2026-128085",
+   "severity": "moderate",
+   "public_date": "2026-11-13",
+   "description": "go.opentelemetry.io/otel/sdk: go.opentelemetry.io/otel/sdk/log: go.opentelemetry.io/otel/trace: OpenTelemetry-Go: Denial of Service via attribute truncation bypass using Unicode re",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-128085"
+  },
+  {
+   "cve": "CVE-2026-123177",
+   "severity": "important",
+   "public_date": "2026-11-13",
+   "description": "dnf5: dnf5daemon-server: dnf5daemon-server: unauthenticated privileged cmdline package fetch/open via add_cmdline_packages",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-123177"
+  },
+  {
+   "cve": "CVE-2026-128824",
+   "severity": "moderate",
+   "public_date": "2026-11-13",
+   "description": "quay: quay: reflected XSS via image_id in v1 registry error responses",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-128824"
+  },
+  {
+   "cve": "CVE-2026-126206",
+   "severity": "moderate",
+   "public_date": "2026-11-12",
+   "description": "loofah: Loofah: Cross-site scripting via improper data URI validation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-126206"
+  },
+  {
+   "cve": "CVE-2026-86324",
+   "severity": "moderate",
+   "public_date": "2026-11-12",
+   "description": "foreman: authorization flaw in the Foreman::Controller::UserAware handling used by Api::V2::SshKeysController",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-86324"
   }
  ],
- "_updated": "2026-10-29T14:01:25Z"
+ "_updated": "2026-11-16T16:52:24Z"
 }

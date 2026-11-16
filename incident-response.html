@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Incident Response — CCoE</title>
+<link rel="icon" type="image/png" href="assets/img/paec2-cc2st3-badge.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"></noscript>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
@@ -113,6 +114,165 @@
         <div class="phase-item reveal"><div class="phase-num">3</div><div><h3>CISO / AODR</h3><p>Per category timelines. Approves enclave-level containment and external notifications.</p></div></div>
         <div class="phase-item reveal"><div class="phase-num">4</div><div><h3>External Parties</h3><p>Army CERT, counterintelligence (insider), law enforcement, and contracting officer (contractor systems) — <b>CISO authorizes all external notifications</b>.</p></div></div>
       </div>
+    </div>
+  </section>
+
+  <!-- DC3 CYBER INCIDENT NOTIFICATION SOP -->
+  <section class="section" id="dc3-sop" style="background:var(--panel); border-top: 1px solid rgba(0,0,0,0.1);">
+    <div class="wrap">
+      <span class="kicker">DC3 External Disclosure SOP</span>
+      <h2>DC3 Cyber Incident Notification (CIN) Triage &amp; Response</h2>
+      <p class="section-sub">Standard operating procedure for G6/Cyber personnel when a cyber incident is disclosed by the Defense Cyber Crime Center (DC3) or Army DAMO.</p>
+      
+      <!-- SOP Meta Information -->
+      <div class="doc-meta" style="margin-bottom: 30px;">
+        <span>OPR: <b>OCIO &amp; G6, PAE C2/CC2 (CPE ST3)</b></span>
+        <span>AUDIENCE: <b>G6 Cyber, Analysts, PPP Leads, PM/PL Leadership</b></span>
+        <span>EFFECTIVE: <b>2026-11-01</b></span>
+      </div>
+
+      <!-- Phase workflow diagram / track -->
+      <div class="phase-track" style="margin-bottom: 40px;">
+        <div class="phase-item reveal">
+          <div class="phase-num">1</div>
+          <div>
+            <h3>Phase 1: Intake &amp; Initial Triage</h3>
+            <p>Log details (CIN ID, lead DAMO, vendor, base contract, threat actor, and data scope) from the pre-coordination notification (CUI or SIPR).</p>
+          </div>
+        </div>
+        <div class="phase-item reveal">
+          <div class="phase-num">2</div>
+          <div>
+            <h3>Phase 2: Army Vantage Correlation</h3>
+            <p>Query base contract PIID in the Vantage Contract Module to trace active task orders, requiring activities, and subcontractor relationships.</p>
+          </div>
+        </div>
+        <div class="phase-item reveal">
+          <div class="phase-num">3</div>
+          <div>
+            <h3>Phase 3: Sensitive Info RFI Process</h3>
+            <p>Coordinate with G5 &amp; PPP Leads to issue targeted RFIs to PMs/PLs to uncover indirect/sub-tier vendor interactions or informal agreements.</p>
+          </div>
+        </div>
+        <div class="phase-item reveal">
+          <div class="phase-num">4</div>
+          <div>
+            <h3>Phase 4: Leadership Reporting &amp; DAMO Coordination</h3>
+            <p>Deliver Executive BLUF assessment and the "5 W's" profile to senior leaders, and coordinate damage assessments with Army DAMO.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detail Grid -->
+      <div class="grid g2" style="margin-bottom: 40px;">
+        <!-- Vantage and Contract Analysis -->
+        <div class="card reveal">
+          <span class="kicker" style="font-size:12px;">Step-by-Step Investigation</span>
+          <h3>Vantage Contract Investigation</h3>
+          <p>Utilize the <a href="https://vantage.army.mil/workspace/module/view/latest/ri.workshop.main.module.e67a8878-63b7-498b-bbf3-f4ee08c85ddc" target="_blank" style="color:var(--crit); font-weight:bold;">Army Vantage Contract Module</a> to investigate:</p>
+          <ul class="checklist">
+            <li><b>Base Contract Query:</b> Search base procurement instrument ID (PIID).</li>
+            <li><b>Task Order Mapping:</b> Look for CPE ST3 markers (PEO ST3, PMs, PLs, or co-located sister units like DEVCOM/CECOM).</li>
+            <li><b>Subcontractor Check:</b> Query the compromised entity across eSRS/FSRS feeds and Supplier Risk Assessment (SPRS) data.</li>
+          </ul>
+          
+          <div class="table-wrap" style="margin-top:15px;">
+            <p style="font-weight:600; font-size:13px; margin-bottom:5px;">The Contract "5 W's" Framework:</p>
+            <table>
+              <thead>
+                <tr>
+                  <th>Element</th>
+                  <th>Information to Capture</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><b>Who</b></td><td>Prime Awardee, Key Subcontractors, KO/ACC, Customer Program Offices.</td></tr>
+                <tr><td><b>What</b></td><td>Contract type (IDIQ, CPFF, FFP), technical scope (M&S, cyber, EW, R&D).</td></tr>
+                <tr><td><b>When</b></td><td>Period of Performance (Ordering period, task order active dates, options).</td></tr>
+                <tr><td><b>Where</b></td><td>Contractor facilities, government work locations (e.g., APG, Orlando, ranges).</td></tr>
+                <tr><td><b>Why</b></td><td>Mission objective / capability supported (e.g., software maintenance, training models).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- RFI Process -->
+        <div class="card reveal">
+          <span class="kicker" style="font-size:12px;">Sub-Tier Partner Inquiries</span>
+          <h3>Sensitive Information RFI Process</h3>
+          <p>Because sub-tier partnerships or Small Business Innovation Research (SBIR/STTR) awards may not register in Vantage immediately, issue this urgent RFI to PM/PL offices within <b>24 hours</b>:</p>
+          
+          <div style="background:rgba(0,0,0,0.03); border-left:3px solid var(--crit); padding:12px; font-family:var(--font-mono); font-size:12px; border-radius:4px; max-height:360px; overflow-y:auto;">
+            <b>SUBJECT: SENSITIVE / URGENT RFI: Vendor Interaction Verification - [Company Name] (CIN [XX-XXX])</b><br><br>
+            <b>BLUF:</b> CPE ST3 G6 Cyber is investigating potential exposure related to DC3 Cyber Incident Notification CIN [XX-XXX] involving cleared defense contractor [Company Name] (Orlando, FL). Please review project rosters, subcontracts, and technical exchanges:<br><br>
+            1. <b>Direct Relationship:</b> Any direct contract, OTA, or SBIR/STTR award with [Company Name] in the past 36 months?<br>
+            2. <b>Sub-Tier Involvement:</b> Is [Company Name] a subcontractor/vendor on any active prime contracts (e.g., under CACI, Leidos, GDIT)?<br>
+            3. <b>Data Sharing:</b> Have teams provided any GFI, CUI, or CTI to [Company Name]?<br>
+            4. <b>Model/Software Use:</b> Are software deliverables or models from [Company Name] integrated into your baseline?<br><br>
+            <i>Provide "Negative Response" if no equities exist. If positive, provide PM POC, contract #, and description of data.</i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Briefing & Damage Assessment -->
+      <div class="grid g2" style="margin-bottom: 40px;">
+        <div class="card reveal">
+          <span class="kicker" style="font-size:12px;">Leadership Communication</span>
+          <h3>Executive Briefing (BLUF Format)</h3>
+          <p>Senior leadership requires immediate answers. Format all notifications to answer:</p>
+          <ul class="checklist">
+            <li><b>Is ST3 compromised?</b> State direct status of data/contracts.</li>
+            <li><b>Why was ST3 identified?</b> Contextual reason (geographic cluster, modeling domain overlap, etc.).</li>
+            <li><b>What actions are underway?</b> Vantage check, G5 RFI distribution, Army DAMO monitoring status.</li>
+          </ul>
+          <div style="background:rgba(0,0,0,0.03); border-left:3px solid var(--ink); padding:12px; font-family:var(--font-mono); font-size:12px; border-radius:4px; margin-top:10px;">
+            <b>MFR / Email Executive Template:</b><br>
+            "CPE ST3 has conducted contract/vendor correlation for CIN [Number] ([Vendor Name]). At this time, [no direct contractual link / a direct link] has been identified... Internal tasking via G5/PPP leads is underway to confirm sub-tier interactions..."
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <span class="kicker" style="font-size:12px;">Damage Assessment Flow</span>
+          <h3>Army DAMO Coordination</h3>
+          <p>When a DC3 CIN matures to an active damage assessment, follow these protocol steps:</p>
+          <ul class="checklist">
+            <li><b>Monitor Ingest:</b> Monitor SIPRNet channels for finalized CIN and technical artifacts from ASA(ALT) Modernization Protection.</li>
+            <li><b>Review Compromised Data:</b> Cross-reference exfiltrated/compromised file listings against ST3 technical repositories/baselines.</li>
+            <li><b>Assess Operational Impact:</b> Evaluate if exposure impacts technical advantage, software baselines, or operational safety.</li>
+            <li><b>Formal Submission:</b> If no ST3 data is identified, submit "No Impact" concurrence. If CTI is present, submit the formal Damage Assessment Worksheet detailing system/PM impact and classification.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Quick Reference Table -->
+      <div class="card reveal">
+        <span class="kicker">Execution Reference</span>
+        <h3>SOP Response Checklist</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Phase</th>
+                <th>Action Item</th>
+                <th>Responsible Party</th>
+                <th style="text-align:center;">Target</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><b>01</b></td><td>Log CIN details (CIN ID, lead DAMO, vendor, base contract, threat actor).</td><td>G6 Cyber Analyst</td><td style="text-align:center;">Upon Ingest</td></tr>
+              <tr><td><b>02</b></td><td>Query base contract PIID in Army Vantage Contract Module.</td><td>G6 Cyber Analyst</td><td style="text-align:center;">Immediate</td></tr>
+              <tr><td><b>03</b></td><td>Filter task orders for ST3 Requiring Activities or PM/PL customers.</td><td>G6 Cyber Analyst</td><td style="text-align:center;">Immediate</td></tr>
+              <tr><td><b>04</b></td><td>Search vendor name in Vantage sub-awards and SPRS risk ratings.</td><td>G6 Cyber Analyst</td><td style="text-align:center;">Immediate</td></tr>
+              <tr><td><b>05</b></td><td>Draft "5 W's" contract profile (Who, What, When, Where, Why).</td><td>G6 Cyber Analyst</td><td style="text-align:center;">Immediate</td></tr>
+              <tr><td><b>06</b></td><td>Coordinate with G5 / PPP Lead to issue targeted RFI to all PMs/PLs.</td><td>G6 / G5 / PPP Lead</td><td style="text-align:center;">≤ 24 hours</td></tr>
+              <tr><td><b>07</b></td><td>Deliver Executive BLUF and "5 W's" response to Leadership (BG/SES).</td><td>CIO &amp; G6</td><td style="text-align:center;">≤ 24 hours</td></tr>
+              <tr><td><b>08</b></td><td>Collate PM/PL RFI responses; verify positive or negative linkage.</td><td>G6 / PPP Lead</td><td style="text-align:center;">Continuous</td></tr>
+              <tr><td><b>09</b></td><td>Report consolidated findings to Army DAMO; coordinate SIPR follow-up.</td><td>CIO &amp; G6</td><td style="text-align:center;">Per DAMO Suspense</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
     </div>
   </section>
 

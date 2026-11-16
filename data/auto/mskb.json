@@ -1,27 +1,55 @@
 {
  "source": "Microsoft Security Response Center (MSRC) CVRF v3.0",
- "source_url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Oct",
- "release_id": "2026-Oct",
- "release_title": "October 2026 Security Updates",
- "release_date": "2026-10-13T07:00:00Z",
- "cve_count": 3327,
- "kb_count": 81,
+ "source_url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov",
+ "release_id": "2026-Nov",
+ "release_title": "November 2026 Security Updates",
+ "release_date": "2026-11-10T08:00:00Z",
+ "cve_count": 1644,
+ "kb_count": 54,
  "kbs": [
   {
-   "kb": "KB5126653",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126653"
+   "kb": "KB5131291",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131291"
   },
   {
-   "kb": "KB5127648",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5127648"
+   "kb": "KB5131085",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131085"
   },
   {
-   "kb": "KB5126646",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126646"
+   "kb": "KB5131096",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131096"
   },
   {
-   "kb": "KB5127646",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5127646"
+   "kb": "KB5131090",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131090"
+  },
+  {
+   "kb": "KB5131087",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131087"
+  },
+  {
+   "kb": "KB5132061",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5132061"
+  },
+  {
+   "kb": "KB5132043",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5132043"
+  },
+  {
+   "kb": "KB5131080",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131080"
+  },
+  {
+   "kb": "KB5131077",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5131077"
+  },
+  {
+   "kb": "KB5132059",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5132059"
+  },
+  {
+   "kb": "KB5124008",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008"
   },
   {
    "kb": "KB5126651",
@@ -34,77 +62,49 @@
   {
    "kb": "KB5126655",
    "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126655"
-  },
-  {
-   "kb": "KB5126835",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126835"
-  },
-  {
-   "kb": "KB5126836",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126836"
-  },
-  {
-   "kb": "KB5126868",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126868"
-  },
-  {
-   "kb": "KB5002928",
-   "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108860"
-  },
-  {
-   "kb": "KB5002927",
-   "url": "https://www.microsoft.com/en-us/download/details.aspx?id=108862"
-  },
-  {
-   "kb": "KB5127666",
-   "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5127666"
-  },
-  {
-   "kb": "KB5127685",
-   "url": "https://www.catalog.update.microsoft.com/Search.aspx?q=KB5127685"
   }
  ],
  "exploitation_more_likely": [
   {
-   "cve": "CVE-2026-100214",
-   "title": "Microsoft Dynamics 365 Business Central Remote Code Execution Vulnerability"
+   "cve": "CVE-2026-105501",
+   "title": "Windows Installer Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-102217",
-   "title": "WebDAV Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-105524",
+   "title": "Windows Management Instrumentation Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-111497",
-   "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder"
+   "cve": "CVE-2026-109473",
+   "title": "Windows Kernel Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-69452",
-   "title": "Windows Enterprise App Management Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-112745",
+   "title": "Azure DevOps Server Information Disclosure Vulnerability"
   },
   {
-   "cve": "CVE-2026-69673",
-   "title": "Windows Update Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-112759",
+   "title": "Windows Task Scheduler Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-69718",
-   "title": "Windows Update Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-112791",
+   "title": "Windows Print Spooler Components Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-69733",
-   "title": "Windows Update Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-112798",
+   "title": "Windows NetBIOS Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-69783",
-   "title": "Windows Update Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-112811",
+   "title": "Windows Print Spooler Components Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-69880",
+   "cve": "CVE-2026-112970",
+   "title": "Windows SMB Client Elevation of Privilege Vulnerability"
+  },
+  {
+   "cve": "CVE-2026-113819",
    "title": "Desktop Window Manager Elevation of Privilege Vulnerability"
-  },
-  {
-   "cve": "CVE-2026-69882",
-   "title": "Windows Update Elevation of Privilege Vulnerability"
   }
  ],
- "_updated": "2026-10-29T14:01:25Z"
+ "_updated": "2026-11-16T16:52:24Z"
 }
