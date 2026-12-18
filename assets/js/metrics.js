@@ -22,8 +22,9 @@ function validate(d){
   if(known(total(s))&&((s.poam.overdue||0)+(s.poam.dueWithin30Days||0)>total(s)))throw Error('Due and overdue exceed backlog');
  }return d.snapshots.slice().sort((a,b)=>a.reportingDate.localeCompare(b.reportingDate));
 }
+function sourceNote(d,esc){var s=d&&d.source;if(!s||!s.pulledAt)return '';var f=function(v){var t=new Date(v);return isNaN(t)?null:t.toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});};var when=f(s.pulledAt);if(!when)return '';if(s.status==='stale'){var last=s.lastSuccessAt&&f(s.lastSuccessAt);return ' <span class="badge b-warn">eMASS refresh failed '+esc(when)+(last?' — showing data pulled '+esc(last):' — showing last saved data')+'</span>';}return ' · eMASS data pulled '+esc(when);}
 function change(a,b){const x=total(a),y=b&&total(b);return known(x)&&known(y)?{net:x-y,percent:y?100*(x-y)/y:null}:null;}
-const api={validate,total,change};if(typeof module!=='undefined')module.exports=api;
+const api={validate,total,change,sourceNote};if(typeof module!=='undefined')module.exports=api;
 if(typeof document==='undefined')return;
 const number=v=>known(v)?v.toLocaleString():'Not available';
 const card=(label,value)=>'<div class="card"><h3>'+esc(label)+'</h3><p style="font-size:1.6rem;font-weight:700">'+esc(value)+'</p></div>';
@@ -33,7 +34,7 @@ async function hydrate(){try{
  const response=await fetch('data/manual/metrics.json',{cache:'no-store'});if(!response.ok)throw Error('Metrics unavailable');
  const raw=await response.json(),snapshots=validate(raw);if(!snapshots.length)return;const s=snapshots.at(-1),previous=snapshots.at(-2),e=s.enterprise||{},a=e.authorizationStatus||{},p=Object.assign({},s.portfolio),delta=change(s,previous);
  if(p.activeSystems===null&&known(e.totalSystems))p.activeSystems=e.totalSystems;if(p.currentAuthorizations===null&&known(a.Valid))p.currentAuthorizations=a.Valid;if(p.expiredAuthorizations===null&&known(a.Expired))p.expiredAuthorizations=a.Expired;
- fill('[data-metrics-date]',(raw.sampleData===true?'<span class="badge b-warn">Illustrative sample data — not real</span> ':'')+'As of '+esc(s.reportingDate));
+ fill('[data-metrics-date]',(raw.sampleData===true?'<span class="badge b-warn">Illustrative sample data — not real</span> ':'')+'As of '+esc(s.reportingDate)+sourceNote(raw,esc));
  const exp=s.systems.filter(r=>r.atoExpiration).map(r=>({...r,days:Math.round((Date.parse(r.atoExpiration)-Date.parse(s.reportingDate))/86400000)})).sort((a,b)=>a.days-b.days);
  const soon=exp.filter(r=>r.days>=0&&r.days<=60).length;
  const expiry=p.authorizationDatesComplete?number(soon):'Not available (dates incomplete)';

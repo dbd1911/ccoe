@@ -1,0 +1,52 @@
+{
+  "_note": "FAKE example data for tests. Field names follow the public eMASS REST API documentation (MITRE emass_client); no real systems.",
+  "meta": {
+    "code": 200
+  },
+  "data": [
+    {
+      "Organization": "Example Org",
+      "System ID": "1",
+      "System Acronym": "x",
+      "Compliant Controls": "100",
+      "Non-Compliant Controls": "10",
+      "Not Applicable Controls": "20",
+      "Unassessed Controls": "5"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "2",
+      "System Acronym": "x",
+      "Compliant Controls": "50",
+      "Non-Compliant Controls": "5",
+      "Not Applicable Controls": "10",
+      "Unassessed Controls": "0"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "4",
+      "System Acronym": "x",
+      "Compliant Controls": "0",
+      "Non-Compliant Controls": "0",
+      "Not Applicable Controls": "0",
+      "Unassessed Controls": "30"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "7",
+      "System Acronym": "x",
+      "Compliant Controls": "999",
+      "Non-Compliant Controls": "999",
+      "Not Applicable Controls": "999",
+      "Unassessed Controls": "999"
+    }
+  ],
+  "pagination": {
+    "totalCount": 4,
+    "totalPages": 1,
+    "pageIndex": 0,
+    "pageSize": 20000,
+    "prevPageUrl": "",
+    "nextPageUrl": ""
+  }
+}

@@ -7,6 +7,8 @@ Static site for the Cybersecurity Center of Excellence operational hub.
 * **Live feeds:** `data/auto/` is refreshed twice daily by the `Update live data feeds`
   GitHub Action (CISA KEV, NVD, MSRC, Ubuntu, Red Hat, Tenable). Enable read/write
   workflow permissions in repo settings for the auto-commit to work.
+* **eMASS metrics:** the GitLab pipeline can pull portfolio metrics from eMASS on a schedule —
+  see [docs/EMASS-INTEGRATION.md](docs/EMASS-INTEGRATION.md).
 * **Downloads:** real template/tool files live under `assets/downloads/`.
 * **ACMA:** `acma.html` is the Cyber Acquisition Career Resource Center — general
   resources only (no login, no individual tracking), governed by the Army DACM

@@ -5,6 +5,8 @@ routine content lives in JSON files — you almost never touch HTML.
 
 ## Quick reference — the two most common edits
 
+**eMASS automation (GitLab copy):** once set up, the GitLab pipeline fills most metrics from eMASS twice a day — see [docs/EMASS-INTEGRATION.md](docs/EMASS-INTEGRATION.md). Hand-entered numbers (workforce, Cyber Task Orders, SIPR) then live in the private data project, not in this file.
+
 **Update portfolio metrics weekly:** append a dated snapshot in `data/manual/metrics.json`. See [the field guide](docs/METRICS-UPDATE.md). Dashboards share this file and preserve history. Missing data appears as unavailable.
 
 **Change the CYBER ALERTS ticker**: open `data/manual/ticker.json`. Each item is

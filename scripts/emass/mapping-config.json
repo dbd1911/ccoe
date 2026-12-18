@@ -1,0 +1,70 @@
+{
+  "_instructions": "How eMASS dashboard values are sorted into the site's metric buckets. Matching ignores case and extra spaces; a value such as 'ATO' also matches an entry ending in '(ATO)'. Any value that matches nothing is listed in the pipeline log under 'Unmapped values' so you can add it here. Edit and commit; no code change needed.",
+
+  "excludeRegistrationTypes": ["Guest"],
+
+  "authorizationStatus": {
+    "Valid": [
+      "Authorization to Operate (ATO)",
+      "ATO with Conditions",
+      "Authorization to Operate with Conditions (ATO w/ Conditions)",
+      "Interim Authorization to Test (IATT)",
+      "Interim Authorization to Operate (IATO)",
+      "Authorization to Use (ATU)",
+      "Common Control Authorization (CCA)"
+    ],
+    "Expired": ["Expired"],
+    "Not Authorized": [
+      "Not Yet Authorized",
+      "Denial of Authorization to Operate (DATO)",
+      "Unaccredited"
+    ],
+    "_excludeFromCounts": ["Decommissioned"]
+  },
+
+  "overallRisk": {
+    "Very Low": ["Very Low"],
+    "Low": ["Low"],
+    "Moderate": ["Moderate", "Medium"],
+    "High": ["High"],
+    "Very High": ["Very High"]
+  },
+
+  "workflow": {
+    "network": "NIPR",
+    "notInWorkflow": ["-", "", "Not Yet Initiated", "Not Applicable", "N/A", "Complete", "Completed"],
+    "stages": {
+      "ISO/PM": ["ISO/PM", "PM/ISO", "PM", "ISO", "Program Manager", "Information System Owner", "System Owner"],
+      "ISSM": ["ISSM", "Information System Security Manager"],
+      "AO": ["AO", "AODR", "Authorizing Official", "Authorizing Official Designated Representative"]
+    }
+  },
+
+  "poam": {
+    "openStatuses": ["Ongoing"],
+    "rawSeverity": {
+      "CAT I": ["I", "CAT I"],
+      "CAT II": ["II", "CAT II"],
+      "CAT III": ["III", "CAT III"]
+    },
+    "trendSeverity": {
+      "Low": ["Very Low", "Low"],
+      "Moderate": ["Moderate"],
+      "High": ["High"],
+      "Very High": ["Very High"]
+    }
+  },
+
+  "_publishNote": "systemList publishes each system's name, authorization end date and open POA&M count (used by the POA&M and Assessment Calendar pages). overduePoamLeaderboard publishes the top systems by overdue count. Set either to false to publish totals only.",
+  "publish": {
+    "overduePoamLeaderboard": true,
+    "systemList": true,
+    "leaderboardSize": 10,
+    "leaderboardNameField": "System Acronym"
+  },
+
+  "history": {
+    "keepDailyDays": 35,
+    "trendMonths": 24
+  }
+}

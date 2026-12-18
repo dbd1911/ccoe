@@ -1,18 +1,66 @@
 image: alpine:latest
 
+stages:
+  - build
+  - deploy
+
+variables:
+  # Any image with Python 3.9+ works; the script uses only the standard library.
+  # Override with a project CI/CD variable if your runner needs an internal registry image.
+  EMASS_PYTHON_IMAGE: "python:3.12-alpine"
+
+# Pulls eMASS dashboards and builds data/manual/metrics.json for the site.
+# Runs only on the default branch, and only once the eMASS and data-project
+# variables exist (see docs/EMASS-INTEGRATION.md), so mirrored feature
+# branches and pipelines before setup are unaffected.
+emass_metrics:
+  stage: build
+  image: $EMASS_PYTHON_IMAGE
+  tags:
+    - cdso-large
+  script:
+    - python3 scripts/emass/build_metrics.py --gitlab --out build/metrics.json
+  artifacts:
+    paths:
+      - build/metrics.json
+    expire_in: 1 week
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH && $EMASS_BASE_URL && $METRICS_DATA_PROJECT
+
+# One-click connection test (CI/CD > Pipelines > play button). Confirms the
+# certificate, API key and org ID work and prints dashboard row counts.
+# Writes nothing and publishes nothing.
+emass_check:
+  stage: build
+  image: $EMASS_PYTHON_IMAGE
+  tags:
+    - cdso-large
+  script:
+    - python3 scripts/emass/build_metrics.py --check
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH && $EMASS_BASE_URL
+      when: manual
+      allow_failure: true
+
 pages:
   stage: deploy
   tags:
     - cdso-large
+  needs:
+    - job: emass_metrics
+      optional: true
   script:
     - mkdir -p .public
     - cp -r * .public/ || true
+    - rm -rf .public/build
     - mv .public public
+    - |
+      if [ -f build/metrics.json ]; then
+        cp build/metrics.json public/data/manual/metrics.json
+        echo "Published eMASS-built metrics.json"
+      fi
   artifacts:
     paths:
       - public
   rules:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
-
-
-

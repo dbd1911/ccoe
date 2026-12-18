@@ -173,7 +173,8 @@
     };
   }
 
-  var api = { validate: validate, validateEnterprise: validateEnterprise, validateCto: validateCto, ctoKpis: ctoKpis, sum: sum, pct: pct };
+  function sourceNote(d,esc){var s=d&&d.source;if(!s||!s.pulledAt)return '';var f=function(v){var t=new Date(v);return isNaN(t)?null:t.toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});};var when=f(s.pulledAt);if(!when)return '';if(s.status==='stale'){var last=s.lastSuccessAt&&f(s.lastSuccessAt);return ' <span class="badge b-warn">eMASS refresh failed '+esc(when)+(last?' — showing data pulled '+esc(last):' — showing last saved data')+'</span>';}return ' · eMASS data pulled '+esc(when);}
+  var api = { sourceNote: sourceNote, validate: validate, validateEnterprise: validateEnterprise, validateCto: validateCto, ctoKpis: ctoKpis, sum: sum, pct: pct };
   if (typeof module !== 'undefined') module.exports = api;
   if (typeof document === 'undefined') return;
 
@@ -509,7 +510,7 @@
       var s = snaps[snaps.length - 1];
       if (!s) return;
       var e = s.enterprise || {}, c = s.cyberTaskOrders || {};
-      fill('[data-ent-date]', (demo || data.sampleData === true ? '<span class="badge b-warn">Illustrative sample data — not real</span> ' : '') + 'As of ' + esc(s.reportingDate));
+      fill('[data-ent-date]', (demo || data.sampleData === true ? '<span class="badge b-warn">Illustrative sample data — not real</span> ' : '') + 'As of ' + esc(s.reportingDate) + (demo ? '' : sourceNote(data, esc)));
       fill('[data-ent-hero]', heroBand(e));
       fill('[data-ent-highlights]', highlights(e));
       fill('[data-ent-dashboard]', dashboard(e));

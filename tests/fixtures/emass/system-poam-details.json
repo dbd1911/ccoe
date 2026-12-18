@@ -1,0 +1,148 @@
+{
+  "_note": "FAKE example data for tests. Field names follow the public eMASS REST API documentation (MITRE emass_client); no real systems.",
+  "meta": {
+    "code": 200
+  },
+  "data": [
+    {
+      "Organization": "Example Org",
+      "System ID": "1",
+      "ID": "9001",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "II",
+      "Severity": "Moderate",
+      "Scheduled Completion Date": "1796749200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "1",
+      "ID": "9002",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "I",
+      "Severity": "High",
+      "Scheduled Completion Date": "1788973200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "1",
+      "ID": "9003",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "III",
+      "Severity": "Low",
+      "Scheduled Completion Date": "1797181200",
+      "Extension Date": "1799341200",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "2",
+      "ID": "9004",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "II",
+      "Severity": "Very High",
+      "Scheduled Completion Date": "1801501200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "2",
+      "ID": "9005",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "II",
+      "Severity": "Very Low",
+      "Scheduled Completion Date": "1804525200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "2",
+      "ID": "9006",
+      "POA&M Item Status": "Completed",
+      "Raw Severity": "I",
+      "Severity": "High",
+      "Scheduled Completion Date": "1795021200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "3",
+      "ID": "9007",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "I",
+      "Severity": "High",
+      "Scheduled Completion Date": "-",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "4",
+      "ID": "9008",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "III",
+      "Severity": "Moderate",
+      "Scheduled Completion Date": "1797526800",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "7",
+      "ID": "9009",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "I",
+      "Severity": "High",
+      "Scheduled Completion Date": "1793293200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "1",
+      "ID": "9010",
+      "POA&M Item Status": "Risk Accepted",
+      "Raw Severity": "II",
+      "Severity": "Moderate",
+      "Scheduled Completion Date": "1792429200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    },
+    {
+      "Organization": "Example Org",
+      "System ID": "5",
+      "ID": "9011",
+      "POA&M Item Status": "Ongoing",
+      "Raw Severity": "-",
+      "Severity": "-",
+      "Scheduled Completion Date": "1814893200",
+      "Extension Date": "-",
+      "Vulnerability Description": "Example finding text that must never be published",
+      "POC": "Example, Person"
+    }
+  ],
+  "pagination": {
+    "totalCount": 11,
+    "totalPages": 1,
+    "pageIndex": 0,
+    "pageSize": 20000,
+    "prevPageUrl": "",
+    "nextPageUrl": ""
+  }
+}

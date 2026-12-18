@@ -1,5 +1,7 @@
 # Weekly metrics update
 
+> **eMASS automation:** on the GitLab copy, eMASS-sourced fields are filled automatically. See [EMASS-INTEGRATION.md](EMASS-INTEGRATION.md) for which fields stay manual and where to edit them.
+
 Edit `data/manual/metrics.json` through your existing repository login. There is no visitor-facing editor or hardcoded password. Repository permissions determine who can edit; restrict write access and protected-branch approvals to your designated account in your hosting environment. This change does not modify repository permissions.
 
 Keep every prior snapshot. Copy the last snapshot, append it to `snapshots`, change `reportingDate` to the report's actual date, and replace all values for that date. Publish through the normal GitLab pipeline. Refreshing a page reads the published file; editing a local file alone does not publish it. Use HTTP hosting, not file://.
