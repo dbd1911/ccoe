@@ -4,180 +4,201 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
-   "id": "USN-9027-2",
-   "title": "Linux kernel (FIPS) vulnerabilities",
-   "published": "2026-11-13",
+   "id": "USN-9847-2",
+   "title": "Linux kernel (Raspberry Pi) vulnerabilities",
+   "published": "2026-12-21",
    "cves": [
-    "CVE-2026-63940",
-    "CVE-2026-98432",
-    "CVE-2026-74350",
-    "CVE-2025-21656",
-    "CVE-2026-99999"
+    "CVE-2022-50300",
+    "CVE-2026-53266",
+    "CVE-2025-38676",
+    "CVE-2022-0480",
+    "CVE-2026-64320"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9027-2"
+   "url": "https://ubuntu.com/security/notices/USN-9847-2"
   },
   {
-   "id": "USN-9091-1",
-   "title": "Linux kernel (NVIDIA Tegra) vulnerabilities",
-   "published": "2026-11-13",
+   "id": "USN-9888-1",
+   "title": "PHP vulnerabilities",
+   "published": "2026-12-21",
    "cves": [
-    "CVE-2026-93141",
-    "CVE-2026-80879",
-    "CVE-2026-98687",
-    "CVE-2026-68261",
-    "CVE-2026-99007",
-    "CVE-2026-72414"
+    "CVE-2026-150630",
+    "CVE-2026-128988",
+    "CVE-2026-151070",
+    "CVE-2026-150728",
+    "CVE-2026-151056",
+    "CVE-2026-150691"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9091-1"
+   "url": "https://ubuntu.com/security/notices/USN-9888-1"
   },
   {
-   "id": "USN-9090-1",
-   "title": "Apache HTTP Server vulnerabilities",
-   "published": "2026-11-12",
+   "id": "USN-9887-1",
+   "title": "Kerberos vulnerabilities",
+   "published": "2026-12-18",
    "cves": [
-    "CVE-2026-42356",
-    "CVE-2026-119618",
-    "CVE-2026-109163",
-    "CVE-2026-106023",
-    "CVE-2026-42528"
+    "CVE-2026-144713",
+    "CVE-2026-144714",
+    "CVE-2026-131918",
+    "CVE-2026-138338",
+    "CVE-2026-144716",
+    "CVE-2026-137717"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9090-1"
+   "url": "https://ubuntu.com/security/notices/USN-9887-1"
   },
   {
-   "id": "USN-9068-1",
-   "title": "Debian-LAN vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9886-1",
+   "title": "curl vulnerabilities",
+   "published": "2026-12-18",
    "cves": [
-    "CVE-2019-3467"
+    "CVE-2026-111482",
+    "CVE-2026-124334",
+    "CVE-2026-8926",
+    "CVE-2026-111878",
+    "CVE-2026-124333",
+    "CVE-2026-111950"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9068-1"
+   "url": "https://ubuntu.com/security/notices/USN-9886-1"
   },
   {
-   "id": "USN-9089-1",
-   "title": "x11vnc vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9885-1",
+   "title": "Samba vulnerabilities",
+   "published": "2026-12-18",
    "cves": [
-    "CVE-2020-29074"
+    "CVE-2026-142146",
+    "CVE-2026-110538",
+    "CVE-2026-154254",
+    "CVE-2022-32744",
+    "CVE-2021-3671",
+    "CVE-2026-142147"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9089-1"
+   "url": "https://ubuntu.com/security/notices/USN-9885-1"
   },
   {
-   "id": "USN-9088-1",
-   "title": "TigerVNC vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9884-1",
+   "title": "Perl vulnerabilities",
+   "published": "2026-12-18",
    "cves": [
-    "CVE-2020-26117"
+    "CVE-2026-139843",
+    "CVE-2026-148636",
+    "CVE-2026-15534",
+    "CVE-2026-151128",
+    "CVE-2026-139845",
+    "CVE-2026-40558"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9088-1"
+   "url": "https://ubuntu.com/security/notices/USN-9884-1"
   },
   {
-   "id": "USN-9087-1",
-   "title": "signing-party vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9883-1",
+   "title": "OpenEXR vulnerability",
+   "published": "2026-12-17",
    "cves": [
-    "CVE-2019-11627"
+    "CVE-2024-31047"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9087-1"
+   "url": "https://ubuntu.com/security/notices/USN-9883-1"
   },
   {
-   "id": "USN-9086-1",
-   "title": "SA-Exim vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9882-1",
+   "title": "ldb vulnerability",
+   "published": "2026-12-17",
    "cves": [
-    "CVE-2019-19920"
+    "CVE-2021-3670"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9086-1"
+   "url": "https://ubuntu.com/security/notices/USN-9882-1"
   },
   {
-   "id": "USN-9085-1",
-   "title": "Ruby OpenID vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9881-1",
+   "title": "talloc vulnerability",
+   "published": "2026-12-17",
    "cves": [
-    "CVE-2019-11027"
+    "CVE-2026-151236"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9085-1"
+   "url": "https://ubuntu.com/security/notices/USN-9881-1"
   },
   {
-   "id": "USN-9084-1",
-   "title": "Radicale vulnerability",
-   "published": "2026-11-12",
+   "id": "USN-9879-1",
+   "title": "Qt vulnerabilities",
+   "published": "2026-12-17",
    "cves": [
-    "CVE-2017-8342"
+    "CVE-2026-11573",
+    "CVE-2026-105946",
+    "CVE-2026-15037",
+    "CVE-2026-131915",
+    "CVE-2025-30348",
+    "CVE-2026-116337"
    ],
-   "url": "https://ubuntu.com/security/notices/USN-9084-1"
+   "url": "https://ubuntu.com/security/notices/USN-9879-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-110331",
+   "cve": "CVE-2026-156220",
+   "severity": "moderate",
+   "public_date": "2026-12-20",
+   "description": "httpd: httpd: Denial of Service via null pointer dereference in find_proto",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156220"
+  },
+  {
+   "cve": "CVE-2026-85463",
    "severity": "important",
-   "public_date": "2026-11-13",
-   "description": "abrt: abrt: incomplete CVE-2026-54228/54229 fix — completeness gate bypassed via attacker-supplied count element",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-110331"
+   "public_date": "2026-12-19",
+   "description": "quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator's cluster privilege",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85463"
   },
   {
-   "cve": "CVE-2026-110330",
-   "severity": "moderate",
-   "public_date": "2026-11-13",
-   "description": "abrt: abrt: abrt-server trusts client-supplied PID= allowing unprivileged read of other processes' /proc environ",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-110330"
-  },
-  {
-   "cve": "CVE-2026-128088",
+   "cve": "CVE-2026-156164",
    "severity": "low",
-   "public_date": "2026-11-13",
-   "description": "russh: russh: SSH agent lock bypass via unverified state during confirmation",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128088"
+   "public_date": "2026-12-19",
+   "description": "wasmtime: Wasmtime: Memory corruption via invalid garbage collection root references",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156164"
   },
   {
-   "cve": "CVE-2026-128087",
-   "severity": "low",
-   "public_date": "2026-11-13",
-   "description": "russh: russh: Information disclosure via premature callback execution prior to host verification",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128087"
-  },
-  {
-   "cve": "CVE-2026-128086",
+   "cve": "CVE-2026-156172",
    "severity": "moderate",
-   "public_date": "2026-11-13",
-   "description": "go.opentelemetry.io/otel: go.opentelemetry.io/otel/baggage: go.opentelemetry.io/otel/propagation: OpenTelemetry Go: Denial of Service via crafted baggage headers",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128086"
+   "public_date": "2026-12-19",
+   "description": "wasmtime: wasmtime: Denial of service via dangling pointer in async import handling",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156172"
   },
   {
-   "cve": "CVE-2026-128085",
+   "cve": "CVE-2026-156176",
    "severity": "moderate",
-   "public_date": "2026-11-13",
-   "description": "go.opentelemetry.io/otel/sdk: go.opentelemetry.io/otel/sdk/log: go.opentelemetry.io/otel/trace: OpenTelemetry-Go: Denial of Service via attribute truncation bypass using Unicode re",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128085"
+   "public_date": "2026-12-19",
+   "description": "wasmtime: Wasmtime: Denial of Service via guest task reuse after subtask cancellation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156176"
   },
   {
-   "cve": "CVE-2026-123177",
+   "cve": "CVE-2026-85461",
    "severity": "important",
-   "public_date": "2026-11-13",
-   "description": "dnf5: dnf5daemon-server: dnf5daemon-server: unauthenticated privileged cmdline package fetch/open via add_cmdline_packages",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-123177"
+   "public_date": "2026-12-19",
+   "description": "quay-builder: quay-builder: Registration JWT logged at INFO level",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85461"
   },
   {
-   "cve": "CVE-2026-128824",
-   "severity": "moderate",
-   "public_date": "2026-11-13",
-   "description": "quay: quay: reflected XSS via image_id in v1 registry error responses",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128824"
+   "cve": "CVE-2026-85462",
+   "severity": "important",
+   "public_date": "2026-12-19",
+   "description": "quay-operator: quay-operator: Cluster-wide wildcard verbs on Secrets, Pods, ServiceAccounts, Roles/RoleBindings via OLM AllNamespaces install",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85462"
   },
   {
-   "cve": "CVE-2026-126206",
-   "severity": "moderate",
-   "public_date": "2026-11-12",
-   "description": "loofah: Loofah: Cross-site scripting via improper data URI validation",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-126206"
+   "cve": "CVE-2026-85470",
+   "severity": "important",
+   "public_date": "2026-12-19",
+   "description": "quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes USERDATA, leaking Ignition secrets to container logs",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85470"
   },
   {
-   "cve": "CVE-2026-86324",
-   "severity": "moderate",
-   "public_date": "2026-11-12",
-   "description": "foreman: authorization flaw in the Foreman::Controller::UserAware handling used by Api::V2::SshKeysController",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-86324"
+   "cve": "CVE-2026-85472",
+   "severity": "important",
+   "public_date": "2026-12-19",
+   "description": "quay: quay: Second-order SSRF and credential disclosure via WWW-Authenticate realm follow",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85472"
+  },
+  {
+   "cve": "CVE-2026-125928",
+   "severity": "important",
+   "public_date": "2026-12-19",
+   "description": "quay: Red Hat Quay: v1 image IDs resolved without a repository check allow cross-repository tag writes",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-125928"
   }
  ],
- "_updated": "2026-11-16T16:52:24Z"
+ "_updated": "2026-12-21T16:29:18Z"
 }

@@ -1,110 +1,110 @@
 {
  "source": "Microsoft Security Response Center (MSRC) CVRF v3.0",
- "source_url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Nov",
- "release_id": "2026-Nov",
- "release_title": "November 2026 Security Updates",
- "release_date": "2026-11-10T08:00:00Z",
- "cve_count": 1644,
- "kb_count": 54,
+ "source_url": "https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec",
+ "release_id": "2026-Dec",
+ "release_title": "December 2026 Security Updates",
+ "release_date": "2026-12-08T08:00:00Z",
+ "cve_count": 3763,
+ "kb_count": 79,
  "kbs": [
   {
-   "kb": "KB5131291",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131291"
+   "kb": "KB5135566",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135566"
   },
   {
-   "kb": "KB5131085",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131085"
+   "kb": "KB5135659",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5135659"
   },
   {
-   "kb": "KB5131096",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131096"
+   "kb": "KB5134635",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5134635"
   },
   {
-   "kb": "KB5131090",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131090"
+   "kb": "KB5134633",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5134633"
   },
   {
-   "kb": "KB5131087",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131087"
+   "kb": "KB5135564",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5135564"
   },
   {
-   "kb": "KB5132061",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5132061"
+   "kb": "KB5143581",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143581"
   },
   {
-   "kb": "KB5132043",
-   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5132043"
+   "kb": "KB5143582",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143582"
   },
   {
-   "kb": "KB5131080",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5131080"
+   "kb": "KB5143583",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143583"
   },
   {
-   "kb": "KB5131077",
-   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5131077"
+   "kb": "KB5143579",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143579"
   },
   {
-   "kb": "KB5132059",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5132059"
+   "kb": "KB5143587",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5143587"
   },
   {
-   "kb": "KB5124008",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5124008"
+   "kb": "KB5143578",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143578"
   },
   {
-   "kb": "KB5126651",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126651"
+   "kb": "KB5143584",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143584"
   },
   {
-   "kb": "KB5126657",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126657"
+   "kb": "KB5143580",
+   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143580"
   },
   {
-   "kb": "KB5126655",
-   "url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126655"
+   "kb": "KB5143588",
+   "url": "https://catalog.update.microsoft.com/Search.aspx?q=KB5143588"
   }
  ],
  "exploitation_more_likely": [
   {
-   "cve": "CVE-2026-105501",
-   "title": "Windows Installer Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-105519",
+   "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-105524",
-   "title": "Windows Management Instrumentation Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-116709",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-109473",
-   "title": "Windows Kernel Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-118284",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-112745",
-   "title": "Azure DevOps Server Information Disclosure Vulnerability"
+   "cve": "CVE-2026-118743",
+   "title": "Microsoft Copilot Elevation of Privilege Vulnerability"
   },
   {
-   "cve": "CVE-2026-112759",
-   "title": "Windows Task Scheduler Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122200",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-112791",
-   "title": "Windows Print Spooler Components Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122203",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-112798",
-   "title": "Windows NetBIOS Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122209",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-112811",
-   "title": "Windows Print Spooler Components Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122215",
+   "title": "Windows Cryptographic Services Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-112970",
-   "title": "Windows SMB Client Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122272",
+   "title": "Windows Hyper-V Remote Code Execution Vulnerability"
   },
   {
-   "cve": "CVE-2026-113819",
-   "title": "Desktop Window Manager Elevation of Privilege Vulnerability"
+   "cve": "CVE-2026-122273",
+   "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability"
   }
  ],
- "_updated": "2026-11-16T16:52:24Z"
+ "_updated": "2026-12-21T16:29:18Z"
 }
