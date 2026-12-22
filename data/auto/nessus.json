@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "611871",
-   "title": "Fedora 44 : nginx / nginx-mod-brotli / nginx-mod-fancyindex / etc (2026-f75d6c07b2)",
-   "link": "https://www.tenable.com/plugins/nessus/611871",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612360",
+   "title": "Rocky Linux 9.6 [CIQ] Security Update: kernel / kernel-64k / kernel-64k-core / kernel-64k-debug / etc (ciqsa-2026_2193)",
+   "link": "https://www.tenable.com/plugins/nessus/612360",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611870",
-   "title": "MiracleLinux 9 : cockpit-366.1-1.el9_9.ML.1 (AXSA:2026-2830:24)",
-   "link": "https://www.tenable.com/plugins/nessus/611870",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612359",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: openssh / openssh-askpass / openssh-cavs / openssh-clients / etc (ciqsa-2026_2196)",
+   "link": "https://www.tenable.com/plugins/nessus/612359",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611869",
-   "title": "MiracleLinux 9 : perl-DBI-1.643-12.el9_9.3 (AXSA:2026-2817:10)",
-   "link": "https://www.tenable.com/plugins/nessus/611869",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612358",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: bpftool / kernel / kernel-abi-stablelists / kernel-core / etc Multiple Vulnerabilities (ciqsa-2026_2194)",
+   "link": "https://www.tenable.com/plugins/nessus/612358",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611868",
-   "title": "MiracleLinux 9 : gcc-toolset-15-gcc-15.2.1-7.4.el9_9.ML.1 (AXSA:2026-2829:07)",
-   "link": "https://www.tenable.com/plugins/nessus/611868",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612357",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: rpcbind (ciqsa-2026_2190)",
+   "link": "https://www.tenable.com/plugins/nessus/612357",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611867",
-   "title": "MiracleLinux 8 : cockpit-appstream-310.10-2.el8_10.ML.1 (AXSA:2026-2805:01)",
-   "link": "https://www.tenable.com/plugins/nessus/611867",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612356",
+   "title": "Rocky Linux 9.6 [CIQ] Security Update: rsyslog / rsyslog-crypto / rsyslog-doc / rsyslog-elasticsearch / etc Multiple Vulnerabilities (ciqsa-2026_2207)",
+   "link": "https://www.tenable.com/plugins/nessus/612356",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611866",
-   "title": "MiracleLinux 9 : xz-5.2.5-8.el9_9.1 (AXSA:2026-2821:02)",
-   "link": "https://www.tenable.com/plugins/nessus/611866",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612355",
+   "title": "Rocky Linux 9.6 [CIQ] Security Update: glib2 / glib2-devel / glib2-doc / glib2-static / glib2-tests Multiple Vulnerabilities (ciqsa-2026_2208)",
+   "link": "https://www.tenable.com/plugins/nessus/612355",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611865",
-   "title": "MiracleLinux 9 : perl-URI-5.09-4.el9_9 (AXSA:2026-2827:03)",
-   "link": "https://www.tenable.com/plugins/nessus/611865",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612354",
+   "title": "Rocky Linux 10.2 [CIQ] Security Update: kernel / kernel-64k / kernel-64k-core / kernel-64k-debug / etc Multiple Vulnerabilities (ciqsa-2026_2195)",
+   "link": "https://www.tenable.com/plugins/nessus/612354",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611864",
-   "title": "MiracleLinux 9 : openssl-3.5.9-1.el9_9.ML.1 (AXSA:2026-2833:21)",
-   "link": "https://www.tenable.com/plugins/nessus/611864",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612353",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: python3-jwt Multiple Vulnerabilities (ciqsa-2026_2186)",
+   "link": "https://www.tenable.com/plugins/nessus/612353",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611863",
-   "title": "MiracleLinux 9 : util-linux-2.37.4-28.el9_9.1 (AXSA:2026-2818:05)",
-   "link": "https://www.tenable.com/plugins/nessus/611863",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612352",
+   "title": "Rocky Linux 9.2 [CIQ] Security Update: xmlrpc-c / xmlrpc-c-c++ / xmlrpc-c-client / xmlrpc-c-client++ / etc Multiple Vulnerabilities (ciqsa-2026_2185)",
+   "link": "https://www.tenable.com/plugins/nessus/612352",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611862",
-   "title": "RHEL 7 : ImageMagick (RHSA-2026:119880)",
-   "link": "https://www.tenable.com/plugins/nessus/611862",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612351",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: perl / perl-Attribute-Handlers / perl-Devel-Peek / etc (ciqsa-2026_2198)",
+   "link": "https://www.tenable.com/plugins/nessus/612351",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611861",
-   "title": "RHEL 9 : gstreamer1-plugins-bad-free (RHSA-2026:119860)",
-   "link": "https://www.tenable.com/plugins/nessus/611861",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612350",
+   "title": "Rocky Linux 10.2 [CIQ] Security Update: rsyslog / rsyslog-crypto / rsyslog-doc / rsyslog-elasticsearch / etc Multiple Vulnerabilities (ciqsa-2026_2205)",
+   "link": "https://www.tenable.com/plugins/nessus/612350",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "611860",
-   "title": "RHEL 9 : postgresql (RHSA-2026:119867)",
-   "link": "https://www.tenable.com/plugins/nessus/611860",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+   "id": "612349",
+   "title": "Rocky Linux 8.6 [CIQ] Security Update: xmlrpc-c / xmlrpc-c-apps / xmlrpc-c-c++ / xmlrpc-c-client / etc Multiple Vulnerabilities (ciqsa-2026_2200)",
+   "link": "https://www.tenable.com/plugins/nessus/612349",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-21T16:29:18Z"
+ "_updated": "2026-12-22T14:44:35Z"
 }

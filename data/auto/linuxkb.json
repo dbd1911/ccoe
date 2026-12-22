@@ -4,6 +4,15 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9889-1",
+   "title": "Error.pm vulnerability",
+   "published": "2026-12-22",
+   "cves": [
+    "CVE-2026-119252"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9889-1"
+  },
+  {
    "id": "USN-9847-2",
    "title": "Linux kernel (Raspberry Pi) vulnerabilities",
    "published": "2026-12-21",
@@ -15,6 +24,19 @@
     "CVE-2026-64320"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9847-2"
+  },
+  {
+   "id": "USN-9782-2",
+   "title": "jq vulnerabilities",
+   "published": "2026-12-21",
+   "cves": [
+    "CVE-2025-9403",
+    "CVE-2026-43894",
+    "CVE-2026-40612",
+    "CVE-2026-54679",
+    "CVE-2026-47770"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9782-2"
   },
   {
    "id": "USN-9888-1",
@@ -103,102 +125,79 @@
     "CVE-2021-3670"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9882-1"
-  },
-  {
-   "id": "USN-9881-1",
-   "title": "talloc vulnerability",
-   "published": "2026-12-17",
-   "cves": [
-    "CVE-2026-151236"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9881-1"
-  },
-  {
-   "id": "USN-9879-1",
-   "title": "Qt vulnerabilities",
-   "published": "2026-12-17",
-   "cves": [
-    "CVE-2026-11573",
-    "CVE-2026-105946",
-    "CVE-2026-15037",
-    "CVE-2026-131915",
-    "CVE-2025-30348",
-    "CVE-2026-116337"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9879-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-156220",
-   "severity": "moderate",
-   "public_date": "2026-12-20",
-   "description": "httpd: httpd: Denial of Service via null pointer dereference in find_proto",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156220"
-  },
-  {
-   "cve": "CVE-2026-85463",
+   "cve": "CVE-2026-116077",
    "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay-operator: quay-operator: routes/custom-host confused-deputy allows tenant-controlled hostname created with operator's cluster privilege",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85463"
+   "public_date": "2026-12-22",
+   "description": "ai-gateway-payload-processing: ai-gateway-payload-processing: Cluster-wide secrets get/list/watch granted by default (multiNamespace: true)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-116077"
   },
   {
-   "cve": "CVE-2026-156164",
+   "cve": "CVE-2026-134857",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "trustyai-service-operator: github.com/red-hat-data-services/trustyai-service-operator: trustyai-service-operator: LMEvalJob RBAC and unrestricted pod volumes/sidecars allow cross-n",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-134857"
+  },
+  {
+   "cve": "CVE-2026-126710",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "models-as-a-service: models-as-a-service: external OIDC preferred_username claim trusted as authorization identity enables cross-user account confusion",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-126710"
+  },
+  {
+   "cve": "CVE-2026-155128",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "oadp-non-admin: velero: velero-plugin-for-aws: oadp-non-admin: tenant-controlled AWS shared-config allows command execution in Velero",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-155128"
+  },
+  {
+   "cve": "CVE-2026-85041",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-85041"
+  },
+  {
+   "cve": "CVE-2026-137688",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-137688"
+  },
+  {
+   "cve": "CVE-2026-156927",
+   "severity": "important",
+   "public_date": "2026-12-21",
+   "description": "xastir: Xastir: Denial of service via stack-based buffer overflow in doHash()",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156927"
+  },
+  {
+   "cve": "CVE-2026-156928",
+   "severity": "important",
+   "public_date": "2026-12-21",
+   "description": "xastir: xastir: Denial of Service via null pointer dereference in UDP server",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156928"
+  },
+  {
+   "cve": "CVE-2026-156957",
    "severity": "low",
-   "public_date": "2026-12-19",
-   "description": "wasmtime: Wasmtime: Memory corruption via invalid garbage collection root references",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156164"
+   "public_date": "2026-12-21",
+   "description": "forgejo: Forgejo: Misleading commit trust badges via missing collaborator checks for SSH signatures",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-156957"
   },
   {
-   "cve": "CVE-2026-156172",
+   "cve": "CVE-2026-94557",
    "severity": "moderate",
-   "public_date": "2026-12-19",
-   "description": "wasmtime: wasmtime: Denial of service via dangling pointer in async import handling",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156172"
-  },
-  {
-   "cve": "CVE-2026-156176",
-   "severity": "moderate",
-   "public_date": "2026-12-19",
-   "description": "wasmtime: Wasmtime: Denial of Service via guest task reuse after subtask cancellation",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156176"
-  },
-  {
-   "cve": "CVE-2026-85461",
-   "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay-builder: quay-builder: Registration JWT logged at INFO level",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85461"
-  },
-  {
-   "cve": "CVE-2026-85462",
-   "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay-operator: quay-operator: Cluster-wide wildcard verbs on Secrets, Pods, ServiceAccounts, Roles/RoleBindings via OLM AllNamespaces install",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85462"
-  },
-  {
-   "cve": "CVE-2026-85470",
-   "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay-builder-qemu: quay-builder-qemu: start.sh enables set -x and echoes USERDATA, leaking Ignition secrets to container logs",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85470"
-  },
-  {
-   "cve": "CVE-2026-85472",
-   "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay: quay: Second-order SSRF and credential disclosure via WWW-Authenticate realm follow",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85472"
-  },
-  {
-   "cve": "CVE-2026-125928",
-   "severity": "important",
-   "public_date": "2026-12-19",
-   "description": "quay: Red Hat Quay: v1 image IDs resolved without a repository check allow cross-repository tag writes",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-125928"
+   "public_date": "2026-12-21",
+   "description": "nfdump: nfdump: Denial of service via out-of-bounds read in capture file parser",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-94557"
   }
  ],
- "_updated": "2026-12-21T16:29:18Z"
+ "_updated": "2026-12-22T14:44:35Z"
 }
