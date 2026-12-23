@@ -1,10 +1,30 @@
 {
  "source": "CISA Known Exploited Vulnerabilities Catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalogVersion": "2026.12.18",
- "dateReleased": "2026-12-18T19:46:51.5617Z",
- "total": 1861,
+ "catalogVersion": "2026.12.22",
+ "dateReleased": "2026-12-22T17:44:22.387Z",
+ "total": 1863,
  "recent": [
+  {
+   "cveID": "CVE-2026-138442",
+   "vendorProject": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and "
+  },
+  {
+   "cveID": "CVE-2026-145459",
+   "vendorProject": "Apple",
+   "product": "iOS and iPadOS",
+   "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "dateAdded": "2026-12-22",
+   "dueDate": "2026-12-25",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
+  },
   {
    "cveID": "CVE-2026-152070",
    "vendorProject": "Acronis",
@@ -13,7 +33,7 @@
    "dateAdded": "2026-12-18",
    "dueDate": "2027-01-01",
    "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
   },
   {
    "cveID": "CVE-2026-152079",
@@ -134,28 +154,8 @@
    "dueDate": "2026-12-20",
    "knownRansomwareCampaignUse": "Unknown",
    "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The iss"
-  },
-  {
-   "cveID": "CVE-2022-32793",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "dateAdded": "2026-12-16",
-   "dueDate": "2026-12-19",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
-  },
-  {
-   "cveID": "CVE-2022-26771",
-   "vendorProject": "Apple",
-   "product": "Multiple Products",
-   "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "dateAdded": "2026-12-16",
-   "dueDate": "2026-12-19",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfa"
   }
  ],
  "tracked_crosscheck": [],
- "_updated": "2026-12-22T14:44:35Z"
+ "_updated": "2026-12-23T14:34:20Z"
 }

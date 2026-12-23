@@ -4,6 +4,45 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9892-1",
+   "title": "Linux kernel (NVIDIA BaseOS) vulnerabilities",
+   "published": "2026-12-22",
+   "cves": [
+    "CVE-2026-97991",
+    "CVE-2026-80859",
+    "CVE-2026-93784",
+    "CVE-2026-97450",
+    "CVE-2026-89742",
+    "CVE-2026-98242"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9892-1"
+  },
+  {
+   "id": "USN-9890-1",
+   "title": "libcaca vulnerabilities",
+   "published": "2026-12-22",
+   "cves": [
+    "CVE-2026-150134",
+    "CVE-2026-150133",
+    "CVE-2026-150132"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9890-1"
+  },
+  {
+   "id": "USN-9888-2",
+   "title": "PHP vulnerabilities",
+   "published": "2026-12-22",
+   "cves": [
+    "CVE-2026-150630",
+    "CVE-2026-128988",
+    "CVE-2026-151070",
+    "CVE-2026-150728",
+    "CVE-2026-151056",
+    "CVE-2024-8928"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9888-2"
+  },
+  {
    "id": "USN-9889-1",
    "title": "Error.pm vulnerability",
    "published": "2026-12-22",
@@ -93,111 +132,79 @@
     "CVE-2026-142147"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9885-1"
-  },
-  {
-   "id": "USN-9884-1",
-   "title": "Perl vulnerabilities",
-   "published": "2026-12-18",
-   "cves": [
-    "CVE-2026-139843",
-    "CVE-2026-148636",
-    "CVE-2026-15534",
-    "CVE-2026-151128",
-    "CVE-2026-139845",
-    "CVE-2026-40558"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9884-1"
-  },
-  {
-   "id": "USN-9883-1",
-   "title": "OpenEXR vulnerability",
-   "published": "2026-12-17",
-   "cves": [
-    "CVE-2024-31047"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9883-1"
-  },
-  {
-   "id": "USN-9882-1",
-   "title": "ldb vulnerability",
-   "published": "2026-12-17",
-   "cves": [
-    "CVE-2021-3670"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9882-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-116077",
+   "cve": "CVE-2026-157696",
    "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "ai-gateway-payload-processing: ai-gateway-payload-processing: Cluster-wide secrets get/list/watch granted by default (multiNamespace: true)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-116077"
+   "public_date": "2026-12-23",
+   "description": "kernel: kernel: Memory corruption via non-atomic page table updates in mremap",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-157696"
   },
   {
-   "cve": "CVE-2026-134857",
-   "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "trustyai-service-operator: github.com/red-hat-data-services/trustyai-service-operator: trustyai-service-operator: LMEvalJob RBAC and unrestricted pod volumes/sidecars allow cross-n",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-134857"
-  },
-  {
-   "cve": "CVE-2026-126710",
-   "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "models-as-a-service: models-as-a-service: external OIDC preferred_username claim trusted as authorization identity enables cross-user account confusion",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-126710"
-  },
-  {
-   "cve": "CVE-2026-155128",
-   "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "oadp-non-admin: velero: velero-plugin-for-aws: oadp-non-admin: tenant-controlled AWS shared-config allows command execution in Velero",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-155128"
-  },
-  {
-   "cve": "CVE-2026-85041",
-   "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "insights-core: insights-core: Local privilege escalation due to insufficient validation of executable paths derived from running processes",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-85041"
-  },
-  {
-   "cve": "CVE-2026-137688",
-   "severity": "important",
-   "public_date": "2026-12-22",
-   "description": "qemu-kvm: vhost-net: use-after-free via re-arming a vring on a freed bounce buffer",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-137688"
-  },
-  {
-   "cve": "CVE-2026-156927",
-   "severity": "important",
-   "public_date": "2026-12-21",
-   "description": "xastir: Xastir: Denial of service via stack-based buffer overflow in doHash()",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156927"
-  },
-  {
-   "cve": "CVE-2026-156928",
-   "severity": "important",
-   "public_date": "2026-12-21",
-   "description": "xastir: xastir: Denial of Service via null pointer dereference in UDP server",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156928"
-  },
-  {
-   "cve": "CVE-2026-156957",
+   "cve": "CVE-2026-157695",
    "severity": "low",
-   "public_date": "2026-12-21",
-   "description": "forgejo: Forgejo: Misleading commit trust badges via missing collaborator checks for SSH signatures",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-156957"
+   "public_date": "2026-12-23",
+   "description": "kernel: kernel: System instability via improper page table handling during memory remapping",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-157695"
   },
   {
-   "cve": "CVE-2026-94557",
+   "cve": "CVE-2026-157694",
    "severity": "moderate",
-   "public_date": "2026-12-21",
-   "description": "nfdump: nfdump: Denial of service via out-of-bounds read in capture file parser",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-94557"
+   "public_date": "2026-12-23",
+   "description": "kernel: kernel: Denial of service via race condition during memory remapping",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-157694"
+  },
+  {
+   "cve": "CVE-2026-158501",
+   "severity": "important",
+   "public_date": "2026-12-23",
+   "description": "snappy-java: snappy-java: out-of-bounds write in BitShuffle.unshuffle(ByteBuffer)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158501"
+  },
+  {
+   "cve": "CVE-2026-158245",
+   "severity": "moderate",
+   "public_date": "2026-12-22",
+   "description": "github.com/FiloSottile/mkcert: mkcert: mkcert: Information disclosure of private keys via insecure file permissions",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158245"
+  },
+  {
+   "cve": "CVE-2026-158254",
+   "severity": "moderate",
+   "public_date": "2026-12-22",
+   "description": "pdm: pdm: Security bypass via project-level TLS configuration override",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158254"
+  },
+  {
+   "cve": "CVE-2026-158255",
+   "severity": "important",
+   "public_date": "2026-12-22",
+   "description": "pdm: pdm: Arbitrary file deletion via unverified virtual environment symlink",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158255"
+  },
+  {
+   "cve": "CVE-2026-113623",
+   "severity": "moderate",
+   "public_date": "2026-12-22",
+   "description": "glib-networking: glib-networking: Denial of service via unbounded memory buffering during TLS handshake",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-113623"
+  },
+  {
+   "cve": "CVE-2026-113626",
+   "severity": "moderate",
+   "public_date": "2026-12-22",
+   "description": "glib2: glib2: Information disclosure via temporary file creation race condition",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-113626"
+  },
+  {
+   "cve": "CVE-2026-157858",
+   "severity": "moderate",
+   "public_date": "2026-12-22",
+   "description": "sssd: StartTLS referral rebind discloses LDAP service bind credentials",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-157858"
   }
  ],
- "_updated": "2026-12-22T14:44:35Z"
+ "_updated": "2026-12-23T14:34:20Z"
 }
