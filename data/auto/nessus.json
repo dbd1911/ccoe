@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "612875",
-   "title": "Azure Linux 3.0 Security Update: pgbouncer (CVE-2026-145684)",
-   "link": "https://www.tenable.com/plugins/nessus/612875",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613043",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-90559",
+   "link": "https://www.tenable.com/plugins/nessus/613043",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612874",
-   "title": "Azure Linux 3.0 Security Update: pgbouncer (CVE-2026-145678)",
-   "link": "https://www.tenable.com/plugins/nessus/612874",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613042",
+   "title": "Amazon Linux 2 : firefox (ALASFIREFOX-2026-072)",
+   "link": "https://www.tenable.com/plugins/nessus/613042",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612873",
-   "title": "Azure Linux 3.0 Security Update: pgbouncer (CVE-2026-145687)",
-   "link": "https://www.tenable.com/plugins/nessus/612873",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613041",
+   "title": "Amazon Linux 2 : libXi, libXi-devel (ALAS-2026-4251)",
+   "link": "https://www.tenable.com/plugins/nessus/613041",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612872",
-   "title": "Azure Linux 3.0 Security Update: krb5 (CVE-2026-71199)",
-   "link": "https://www.tenable.com/plugins/nessus/612872",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613040",
+   "title": "Amazon Linux 2 : libvirt, libvirt-admin, libvirt-bash-completion (ALAS-2026-4246)",
+   "link": "https://www.tenable.com/plugins/nessus/613040",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612871",
-   "title": "Azure Linux 3.0 Security Update: perl-Clone (CVE-2026-151077)",
-   "link": "https://www.tenable.com/plugins/nessus/612871",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613039",
+   "title": "Amazon Linux 2 : webkitgtk4, webkitgtk4-devel, webkitgtk4-jsc (ALAS-2026-4245)",
+   "link": "https://www.tenable.com/plugins/nessus/613039",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612870",
-   "title": "Azure Linux 3.0 Security Update: vim (CVE-2026-155337)",
-   "link": "https://www.tenable.com/plugins/nessus/612870",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613038",
+   "title": "Rocky Linux 9.2 [CIQ] Security Update: mod_http2 (ciqsa-2026_2219)",
+   "link": "https://www.tenable.com/plugins/nessus/613038",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612869",
-   "title": "Azure Linux 3.0 Security Update: vim (CVE-2026-155336)",
-   "link": "https://www.tenable.com/plugins/nessus/612869",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613037",
+   "title": "Rocky Linux 9.2 [CIQ] Security Update: ctdb / libnetapi / libnetapi-devel / libsmbclient / etc Multiple Vulnerabilities (ciqsa-2026_2230)",
+   "link": "https://www.tenable.com/plugins/nessus/613037",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612868",
-   "title": "Azure Linux 3.0 Security Update: perl (CVE-2026-151128)",
-   "link": "https://www.tenable.com/plugins/nessus/612868",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613036",
+   "title": "Rocky Linux 10.2 [CIQ] Security Update: python3-rpm / rpm / rpm-apidocs / rpm-build / rpm-build-libs / etc Multiple Vulnerabilities (ciqsa-2026_2231)",
+   "link": "https://www.tenable.com/plugins/nessus/613036",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612867",
-   "title": "Azure Linux 3.0 Security Update: perl (CVE-2026-151129)",
-   "link": "https://www.tenable.com/plugins/nessus/612867",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613035",
+   "title": "Rocky Linux 10.2 [CIQ] Security Update: mod_md (ciqsa-2026_2222)",
+   "link": "https://www.tenable.com/plugins/nessus/613035",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612866",
-   "title": "Azure Linux 3.0 Security Update: pgbouncer (CVE-2026-145686)",
-   "link": "https://www.tenable.com/plugins/nessus/612866",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613034",
+   "title": "Rocky Linux 9.6 [CIQ] Security Update: 389-ds-base / 389-ds-base-devel / 389-ds-base-libs / etc Multiple Vulnerabilities (ciqsa-2026_2225)",
+   "link": "https://www.tenable.com/plugins/nessus/613034",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612865",
-   "title": "Azure Linux 3.0 Security Update: vim (CVE-2026-155333)",
-   "link": "https://www.tenable.com/plugins/nessus/612865",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613033",
+   "title": "Rocky Linux 9.6 [CIQ] Security Update: mariadb / mariadb-backup / mariadb-common / mariadb-devel / etc Multiple Vulnerabilities (ciqsa-2026_2227)",
+   "link": "https://www.tenable.com/plugins/nessus/613033",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "612864",
-   "title": "Azure Linux 3.0 Security Update: emacs (CVE-2026-149590)",
-   "link": "https://www.tenable.com/plugins/nessus/612864",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+   "id": "613032",
+   "title": "Rocky Linux 10.2 [CIQ] Security Update: python3-unbound / unbound / unbound-anchor / unbound-devel / etc (ciqsa-2026_2228)",
+   "link": "https://www.tenable.com/plugins/nessus/613032",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-23T14:34:20Z"
+ "_updated": "2026-12-24T14:34:03Z"
 }

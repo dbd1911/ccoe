@@ -1,10 +1,50 @@
 {
  "source": "CISA Known Exploited Vulnerabilities Catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalogVersion": "2026.12.22",
- "dateReleased": "2026-12-22T17:44:22.387Z",
- "total": 1863,
+ "catalogVersion": "2026.12.23",
+ "dateReleased": "2026-12-23T17:48:01.4745Z",
+ "total": 1867,
  "recent": [
+  {
+   "cveID": "CVE-2026-156442",
+   "vendorProject": "Quantum",
+   "product": "CatDV",
+   "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity ove"
+  },
+  {
+   "cveID": "CVE-2026-156441",
+   "vendorProject": "Quantum",
+   "product": "CatDV",
+   "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account t"
+  },
+  {
+   "cveID": "CVE-2026-125615",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+  },
+  {
+   "cveID": "CVE-2026-144980",
+   "vendorProject": "Six Apart",
+   "product": "Movable Type",
+   "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "dateAdded": "2026-12-23",
+   "dueDate": "2026-12-26",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+  },
   {
    "cveID": "CVE-2026-138442",
    "vendorProject": "ServiceNow",
@@ -114,48 +154,8 @@
    "dueDate": "2026-12-21",
    "knownRansomwareCampaignUse": "Unknown",
    "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged m"
-  },
-  {
-   "cveID": "CVE-2026-155112",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2026-12-21",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the sy"
-  },
-  {
-   "cveID": "CVE-2026-151754",
-   "vendorProject": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-17",
-   "dueDate": "2026-12-20",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Succes"
-  },
-  {
-   "cveID": "CVE-2026-154269",
-   "vendorProject": "Drupal",
-   "product": "Core",
-   "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
-   "dateAdded": "2026-12-17",
-   "dueDate": "2026-12-20",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit thi"
-  },
-  {
-   "cveID": "CVE-2026-133146",
-   "vendorProject": "Ping Identity",
-   "product": "PingAM",
-   "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "dateAdded": "2026-12-17",
-   "dueDate": "2026-12-20",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The iss"
   }
  ],
  "tracked_crosscheck": [],
- "_updated": "2026-12-23T14:34:20Z"
+ "_updated": "2026-12-24T14:34:03Z"
 }
