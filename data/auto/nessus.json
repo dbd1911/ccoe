@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "613043",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-90559",
-   "link": "https://www.tenable.com/plugins/nessus/613043",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614262",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-102743",
+   "link": "https://www.tenable.com/plugins/nessus/614262",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613042",
-   "title": "Amazon Linux 2 : firefox (ALASFIREFOX-2026-072)",
-   "link": "https://www.tenable.com/plugins/nessus/613042",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614261",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12674",
+   "link": "https://www.tenable.com/plugins/nessus/614261",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613041",
-   "title": "Amazon Linux 2 : libXi, libXi-devel (ALAS-2026-4251)",
-   "link": "https://www.tenable.com/plugins/nessus/613041",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614260",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12830",
+   "link": "https://www.tenable.com/plugins/nessus/614260",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613040",
-   "title": "Amazon Linux 2 : libvirt, libvirt-admin, libvirt-bash-completion (ALAS-2026-4246)",
-   "link": "https://www.tenable.com/plugins/nessus/613040",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614259",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12640",
+   "link": "https://www.tenable.com/plugins/nessus/614259",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613039",
-   "title": "Amazon Linux 2 : webkitgtk4, webkitgtk4-devel, webkitgtk4-jsc (ALAS-2026-4245)",
-   "link": "https://www.tenable.com/plugins/nessus/613039",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614258",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12637",
+   "link": "https://www.tenable.com/plugins/nessus/614258",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613038",
-   "title": "Rocky Linux 9.2 [CIQ] Security Update: mod_http2 (ciqsa-2026_2219)",
-   "link": "https://www.tenable.com/plugins/nessus/613038",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614257",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12641",
+   "link": "https://www.tenable.com/plugins/nessus/614257",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613037",
-   "title": "Rocky Linux 9.2 [CIQ] Security Update: ctdb / libnetapi / libnetapi-devel / libsmbclient / etc Multiple Vulnerabilities (ciqsa-2026_2230)",
-   "link": "https://www.tenable.com/plugins/nessus/613037",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614256",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12873",
+   "link": "https://www.tenable.com/plugins/nessus/614256",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613036",
-   "title": "Rocky Linux 10.2 [CIQ] Security Update: python3-rpm / rpm / rpm-apidocs / rpm-build / rpm-build-libs / etc Multiple Vulnerabilities (ciqsa-2026_2231)",
-   "link": "https://www.tenable.com/plugins/nessus/613036",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614255",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-111023",
+   "link": "https://www.tenable.com/plugins/nessus/614255",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613035",
-   "title": "Rocky Linux 10.2 [CIQ] Security Update: mod_md (ciqsa-2026_2222)",
-   "link": "https://www.tenable.com/plugins/nessus/613035",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614254",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12840",
+   "link": "https://www.tenable.com/plugins/nessus/614254",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613034",
-   "title": "Rocky Linux 9.6 [CIQ] Security Update: 389-ds-base / 389-ds-base-devel / 389-ds-base-libs / etc Multiple Vulnerabilities (ciqsa-2026_2225)",
-   "link": "https://www.tenable.com/plugins/nessus/613034",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614253",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-15364",
+   "link": "https://www.tenable.com/plugins/nessus/614253",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613033",
-   "title": "Rocky Linux 9.6 [CIQ] Security Update: mariadb / mariadb-backup / mariadb-common / mariadb-devel / etc Multiple Vulnerabilities (ciqsa-2026_2227)",
-   "link": "https://www.tenable.com/plugins/nessus/613033",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614252",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-102746",
+   "link": "https://www.tenable.com/plugins/nessus/614252",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "613032",
-   "title": "Rocky Linux 10.2 [CIQ] Security Update: python3-unbound / unbound / unbound-anchor / unbound-devel / etc (ciqsa-2026_2228)",
-   "link": "https://www.tenable.com/plugins/nessus/613032",
-   "published": "Thu, 24 Dec 2026 00:00:00 GMT"
+   "id": "614251",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-111019",
+   "link": "https://www.tenable.com/plugins/nessus/614251",
+   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-24T14:34:03Z"
+ "_updated": "2026-12-25T14:27:37Z"
 }

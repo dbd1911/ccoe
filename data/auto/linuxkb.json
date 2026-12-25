@@ -4,6 +4,33 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9926-1",
+   "title": "Anacron vulnerability",
+   "published": "2026-12-25",
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9926-1"
+  },
+  {
+   "id": "USN-9925-1",
+   "title": "Expat vulnerability",
+   "published": "2026-12-24",
+   "cves": [
+    "CVE-2026-154165"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9925-1"
+  },
+  {
+   "id": "USN-9924-1",
+   "title": "PHP vulnerability",
+   "published": "2026-12-24",
+   "cves": [
+    "CVE-2026-129289"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9924-1"
+  },
+  {
    "id": "USN-9888-3",
    "title": "PHP regression",
    "published": "2026-12-24",
@@ -80,51 +107,51 @@
     "CVE-2026-68121"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9920-1"
-  },
-  {
-   "id": "USN-9919-1",
-   "title": "Linux kernel (Azure) vulnerabilities",
-   "published": "2026-12-23",
-   "cves": [
-    "CVE-2025-39743",
-    "CVE-2026-139281",
-    "CVE-2026-74350",
-    "CVE-2026-100081",
-    "CVE-2026-99362",
-    "CVE-2026-68121"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9919-1"
-  },
-  {
-   "id": "USN-9918-1",
-   "title": "Linux kernel (AWS FIPS) vulnerabilities",
-   "published": "2026-12-23",
-   "cves": [
-    "CVE-2025-39743",
-    "CVE-2026-139281",
-    "CVE-2026-100041",
-    "CVE-2023-53305",
-    "CVE-2026-74350",
-    "CVE-2026-146225"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9918-1"
-  },
-  {
-   "id": "USN-9917-1",
-   "title": "Linux kernel vulnerabilities",
-   "published": "2026-12-23",
-   "cves": [
-    "CVE-2026-74350",
-    "CVE-2026-146227",
-    "CVE-2026-99362",
-    "CVE-2026-68121",
-    "CVE-2026-100081",
-    "CVE-2026-100041"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9917-1"
   }
  ],
  "redhat": [
+  {
+   "cve": "CVE-2026-159686",
+   "severity": "moderate",
+   "public_date": "2026-12-25",
+   "description": "gcc: gcc: FPSCR register corruption and leakage across the TrustZone-M boundary (Armv8.0-M, Armv8.1-M)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-159686"
+  },
+  {
+   "cve": "CVE-2026-159651",
+   "severity": "moderate",
+   "public_date": "2026-12-24",
+   "description": "anacron: anacron: Local root code-execution backdoor in Debian packaging (2.3-46 through 2.3-53)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-159651"
+  },
+  {
+   "cve": "CVE-2026-159548",
+   "severity": "important",
+   "public_date": "2026-12-24",
+   "description": "ptp-operator: ptp-operator: potential privilege escalation due to OLMv0 RBAC role aggregation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-159548"
+  },
+  {
+   "cve": "CVE-2026-159594",
+   "severity": "moderate",
+   "public_date": "2026-12-24",
+   "description": "bluez: BlueZ: Heap Buffer Overflow in `encode_pdu()` via integer overflow",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-159594"
+  },
+  {
+   "cve": "CVE-2026-159595",
+   "severity": "moderate",
+   "public_date": "2026-12-24",
+   "description": "bluez: BlueZ: sdp_gen_record_pdu()` two-pass SDP record serializer heap-based buffer overflow",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-159595"
+  },
+  {
+   "cve": "CVE-2026-120759",
+   "severity": "moderate",
+   "public_date": "2026-12-23",
+   "description": "hdf5: hdf5: Denial of Service via out-of-bounds read in binary export",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-120759"
+  },
   {
    "cve": "CVE-2026-158982",
    "severity": "moderate",
@@ -133,68 +160,26 @@
    "url": "https://access.redhat.com/security/cve/CVE-2026-158982"
   },
   {
-   "cve": "CVE-2026-158922",
+   "cve": "CVE-2026-158904",
    "severity": "moderate",
    "public_date": "2026-12-23",
-   "description": "org.keycloak:keycloak-services: Managed organization member can bypass identity provider restriction through first broker login",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-158922"
+   "description": "rsyslog: Unauthenticated remote DoS in TCP input modules via malformed octet-counted frames",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158904"
   },
   {
-   "cve": "CVE-2026-14284",
-   "severity": "important",
-   "public_date": "2026-12-23",
-   "description": "keras: Keras: Arbitrary code execution via unsafe model configuration deserialization",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-14284"
-  },
-  {
-   "cve": "CVE-2026-158641",
+   "cve": "CVE-2026-158905",
    "severity": "moderate",
    "public_date": "2026-12-23",
-   "description": "insights-core: insights-core: Local privilege escalation in insights-core via insufficient validation of executables on FUSE file systems",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-158641"
+   "description": "rsyslog: Overlong fractional seconds in a timestamp injects a raw character into log output and can stop rsyslog with ommongodb",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158905"
   },
   {
-   "cve": "CVE-2026-157696",
-   "severity": "important",
-   "public_date": "2026-12-23",
-   "description": "kernel: kernel: Memory corruption via non-atomic page table updates in mremap",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-157696"
-  },
-  {
-   "cve": "CVE-2026-157695",
-   "severity": "low",
-   "public_date": "2026-12-23",
-   "description": "kernel: kernel: System instability via improper page table handling during memory remapping",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-157695"
-  },
-  {
-   "cve": "CVE-2026-157694",
+   "cve": "CVE-2026-158906",
    "severity": "moderate",
    "public_date": "2026-12-23",
-   "description": "kernel: kernel: Denial of service via race condition during memory remapping",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-157694"
-  },
-  {
-   "cve": "CVE-2026-158501",
-   "severity": "important",
-   "public_date": "2026-12-23",
-   "description": "snappy-java: snappy-java: out-of-bounds write in BitShuffle.unshuffle(ByteBuffer)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-158501"
-  },
-  {
-   "cve": "CVE-2026-158778",
-   "severity": "moderate",
-   "public_date": "2026-12-23",
-   "description": "cockpit: cockpit: Denial of Service via unbounded memory allocation in the outbound WebSocket queue",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-158778"
-  },
-  {
-   "cve": "CVE-2026-128861",
-   "severity": "moderate",
-   "public_date": "2026-12-23",
-   "description": "spice: spice-server: spice: guest-controlled self_bitmap_area causes host-heap out-of-bounds read",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-128861"
+   "description": "rsyslog: imptcp ignores $AllowedSender TCP directive, allowing unauthorized log injection",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-158906"
   }
  ],
- "_updated": "2026-12-24T14:34:03Z"
+ "_updated": "2026-12-25T14:27:37Z"
 }

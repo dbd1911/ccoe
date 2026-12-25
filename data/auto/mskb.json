@@ -4,7 +4,7 @@
  "release_id": "2026-Dec",
  "release_title": "December 2026 Security Updates",
  "release_date": "2026-12-08T08:00:00Z",
- "cve_count": 3965,
+ "cve_count": 4332,
  "kb_count": 79,
  "kbs": [
   {
@@ -106,5 +106,5 @@
    "title": "Windows App Client for Windows Desktop Remote Code Execution Vulnerability"
   }
  ],
- "_updated": "2026-12-24T14:34:03Z"
+ "_updated": "2026-12-25T14:27:37Z"
 }
