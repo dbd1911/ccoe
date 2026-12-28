@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "614262",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-102743",
-   "link": "https://www.tenable.com/plugins/nessus/614262",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614808",
+   "title": "MiracleLinux 8 : NetworkManager-1.40.16-22.el8_10.ML.1 (AXSA:2026-2950:12)",
+   "link": "https://www.tenable.com/plugins/nessus/614808",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614261",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12674",
-   "link": "https://www.tenable.com/plugins/nessus/614261",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614807",
+   "title": "MiracleLinux 9 : webkit2gtk3-2.54.2-3.el9_9 (AXSA:2026-2951:19)",
+   "link": "https://www.tenable.com/plugins/nessus/614807",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614260",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12830",
-   "link": "https://www.tenable.com/plugins/nessus/614260",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614806",
+   "title": "CentOS Linux 8 [TuxCare] Security Update: bpftool / kernel / kernel-core / kernel-cross-headers / etc Multiple Vulnerabilities (CENTOS-STREAM8:CLSA-2026:1798436",
+   "link": "https://www.tenable.com/plugins/nessus/614806",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614259",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12640",
-   "link": "https://www.tenable.com/plugins/nessus/614259",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614805",
+   "title": "AlmaLinux 9.2 [TuxCare] Security Update: go-toolset / golang / golang-bin / golang-docs / golang-misc / etc Multiple Vulnerabilities (ALMALINUX9.2:CLSA-2026:179",
+   "link": "https://www.tenable.com/plugins/nessus/614805",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614258",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12637",
-   "link": "https://www.tenable.com/plugins/nessus/614258",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614804",
+   "title": "MiracleLinux 9 : dotnet9.0-9.0.124-1.el9_9.ML.1 (AXSA:2026-2948:25)",
+   "link": "https://www.tenable.com/plugins/nessus/614804",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614257",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12641",
-   "link": "https://www.tenable.com/plugins/nessus/614257",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614803",
+   "title": "MiracleLinux 9 : tomcat-9.0.121-3.el9_9 (AXSA:2026-2946:12)",
+   "link": "https://www.tenable.com/plugins/nessus/614803",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614256",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12873",
-   "link": "https://www.tenable.com/plugins/nessus/614256",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614802",
+   "title": "MiracleLinux 9 : gnome-remote-desktop-40.0-13.el9_9 (AXSA:2026-2947:02)",
+   "link": "https://www.tenable.com/plugins/nessus/614802",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614255",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-111023",
-   "link": "https://www.tenable.com/plugins/nessus/614255",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614801",
+   "title": "MiracleLinux 8 : grafana-9.2.10-43.el8_10 (AXSA:2026-2943:42)",
+   "link": "https://www.tenable.com/plugins/nessus/614801",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614254",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-12840",
-   "link": "https://www.tenable.com/plugins/nessus/614254",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614800",
+   "title": "MiracleLinux 8 : kernel-4.18.0-553.201.1.el8_10 (AXSA:2026-2935:156)",
+   "link": "https://www.tenable.com/plugins/nessus/614800",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614253",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-15364",
-   "link": "https://www.tenable.com/plugins/nessus/614253",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614799",
+   "title": "MiracleLinux 9 : jackson-databind-2.21.6-1.el9_9.1 (AXSA:2026-2949:02)",
+   "link": "https://www.tenable.com/plugins/nessus/614799",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614252",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-102746",
-   "link": "https://www.tenable.com/plugins/nessus/614252",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614798",
+   "title": "MiracleLinux 9 : grafana-10.2.6-24.el9_9.8 (AXSA:2026-2944:43)",
+   "link": "https://www.tenable.com/plugins/nessus/614798",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "614251",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-111019",
-   "link": "https://www.tenable.com/plugins/nessus/614251",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT"
+   "id": "614797",
+   "title": "MiracleLinux 9 : bind9.18-9.18.29-29.el9_9 (AXSA:2026-2945:10)",
+   "link": "https://www.tenable.com/plugins/nessus/614797",
+   "published": "Mon, 28 Dec 2026 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-25T14:27:37Z"
+ "_updated": "2026-12-28T17:25:40Z"
 }
