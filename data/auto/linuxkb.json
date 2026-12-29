@@ -4,6 +4,33 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9932-1",
+   "title": "CharLS vulnerability",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2026-160089"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9932-1"
+  },
+  {
+   "id": "USN-9931-1",
+   "title": "libjxl vulnerability",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2026-158231"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9931-1"
+  },
+  {
+   "id": "USN-9930-1",
+   "title": "rsyslog vulnerability",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2026-151656"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9930-1"
+  },
+  {
    "id": "USN-9929-1",
    "title": "curl regression",
    "published": "2026-12-28",
@@ -58,36 +85,51 @@
     "CVE-2026-154165"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9925-1"
-  },
-  {
-   "id": "USN-9924-1",
-   "title": "PHP vulnerability",
-   "published": "2026-12-24",
-   "cves": [
-    "CVE-2026-129289"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9924-1"
-  },
-  {
-   "id": "USN-9888-3",
-   "title": "PHP regression",
-   "published": "2026-12-24",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-9888-3"
-  },
-  {
-   "id": "USN-9923-1",
-   "title": "GNU C Library vulnerabilities",
-   "published": "2026-12-23",
-   "cves": [
-    "CVE-2026-148716",
-    "CVE-2026-146838",
-    "CVE-2026-146837"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9923-1"
   }
  ],
  "redhat": [
+  {
+   "cve": "CVE-2026-103103",
+   "severity": "moderate",
+   "public_date": "2026-12-29",
+   "description": "shim-unsigned-x64: shim-unsigned-aarch64: shim: MokManager stack overflow when GetVariable reuses DataSize from MokAuth into MokDelAuth",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-103103"
+  },
+  {
+   "cve": "CVE-2026-160825",
+   "severity": "important",
+   "public_date": "2026-12-28",
+   "description": "pdf-reader: pdf-reader: Denial of Service via improper handling of compressed LZW data",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-160825"
+  },
+  {
+   "cve": "CVE-2026-154398",
+   "severity": "important",
+   "public_date": "2026-12-28",
+   "description": "mod_perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-154398"
+  },
+  {
+   "cve": "CVE-2026-154397",
+   "severity": "important",
+   "public_date": "2026-12-28",
+   "description": "mod_perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-154397"
+  },
+  {
+   "cve": "CVE-2026-154396",
+   "severity": "important",
+   "public_date": "2026-12-28",
+   "description": "mod_perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse)",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-154396"
+  },
+  {
+   "cve": "CVE-2026-151086",
+   "severity": "important",
+   "public_date": "2026-12-28",
+   "description": "mod_perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-151086"
+  },
   {
    "cve": "CVE-2026-48841",
    "severity": "moderate",
@@ -115,49 +157,7 @@
    "public_date": "2026-12-27",
    "description": "vim: Vim: arbitrary command execution via improper directory name handling",
    "url": "https://access.redhat.com/security/cve/CVE-2026-160592"
-  },
-  {
-   "cve": "CVE-2026-160589",
-   "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "vim: vim: Arbitrary code execution via unescaped directory paths in Cucumber plugin",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160589"
-  },
-  {
-   "cve": "CVE-2026-160590",
-   "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "vim: Vim: Arbitrary command execution via unescaped directory paths in Ruby filetype plugin",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160590"
-  },
-  {
-   "cve": "CVE-2026-160591",
-   "severity": "important",
-   "public_date": "2026-12-27",
-   "description": "vim: Vim: Arbitrary command execution via key codes set from a modeline",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160591"
-  },
-  {
-   "cve": "CVE-2026-159352",
-   "severity": "important",
-   "public_date": "2026-12-25",
-   "description": "gdal: heap-based buffer overflow in NCDFGet1DVar()",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-159352"
-  },
-  {
-   "cve": "CVE-2026-159686",
-   "severity": "moderate",
-   "public_date": "2026-12-25",
-   "description": "gcc: gcc: FPSCR register corruption and leakage across the TrustZone-M boundary (Armv8.0-M, Armv8.1-M)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-159686"
-  },
-  {
-   "cve": "CVE-2026-159651",
-   "severity": "moderate",
-   "public_date": "2026-12-24",
-   "description": "anacron: anacron: Local root code-execution backdoor in Debian packaging (2.3-46 through 2.3-53)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-159651"
   }
  ],
- "_updated": "2026-12-28T17:25:40Z"
+ "_updated": "2026-12-29T15:33:22Z"
 }
