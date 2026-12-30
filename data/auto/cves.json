@@ -2,8 +2,57 @@
  "source": "NVD (NIST) — CRITICAL severity CVEs published in the last 7 days",
  "source_url": "https://nvd.nist.gov/vuln/search",
  "window_days": 7,
- "total_in_window": 23,
+ "total_in_window": 32,
  "items": [
+  {
+   "id": "CVE-2026-161538",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be"
+  },
+  {
+   "id": "CVE-2026-161581",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorizatio"
+  },
+  {
+   "id": "CVE-2026-162121",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit ha"
+  },
+  {
+   "id": "CVE-2026-162122",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads t"
+  },
+  {
+   "id": "CVE-2026-162124",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injectio"
+  },
+  {
+   "id": "CVE-2026-162129",
+   "published": "2026-12-30",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument "
+  },
+  {
+   "id": "CVE-2026-161531",
+   "published": "2026-12-29",
+   "score": 10.0,
+   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+   "description": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. T"
+  },
   {
    "id": "CVE-2026-160180",
    "published": "2026-12-27",
@@ -26,68 +75,19 @@
    "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation "
   },
   {
-   "id": "CVE-2026-156911",
-   "published": "2026-12-22",
-   "score": 10.0,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-   "description": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature."
-  },
-  {
-   "id": "CVE-2026-158533",
-   "published": "2026-12-23",
+   "id": "CVE-2026-161499",
+   "published": "2026-12-29",
    "score": 9.9,
    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-   "description": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The att"
+   "description": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os comm"
   },
   {
-   "id": "CVE-2026-157897",
-   "published": "2026-12-22",
-   "score": 9.9,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-   "description": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers ca"
-  },
-  {
-   "id": "CVE-2026-156255",
-   "published": "2026-12-22",
-   "score": 9.9,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-   "description": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c"
-  },
-  {
-   "id": "CVE-2026-161356",
-   "published": "2026-12-29",
+   "id": "CVE-2023-54432",
+   "published": "2026-12-30",
    "score": 9.8,
    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "description": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin "
-  },
-  {
-   "id": "CVE-2026-161469",
-   "published": "2026-12-29",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "description": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the syst"
-  },
-  {
-   "id": "CVE-2026-161571",
-   "published": "2026-12-29",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "description": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username ca"
-  },
-  {
-   "id": "CVE-2026-82515",
-   "published": "2026-12-29",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "description": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined wit"
-  },
-  {
-   "id": "CVE-2026-160954",
-   "published": "2026-12-28",
-   "score": 9.8,
-   "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-   "description": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authenticat"
+   "description": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a"
   }
  ],
- "_updated": "2026-12-29T15:33:22Z"
+ "_updated": "2026-12-30T14:49:37Z"
 }

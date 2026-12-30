@@ -1,10 +1,50 @@
 {
  "source": "CISA Known Exploited Vulnerabilities Catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalogVersion": "2026.12.28",
- "dateReleased": "2026-12-28T18:50:03.3861Z",
- "total": 1870,
+ "catalogVersion": "2026.12.29",
+ "dateReleased": "2026-12-29T17:48:43.0698Z",
+ "total": 1874,
  "recent": [
+  {
+   "cveID": "CVE-2026-161211",
+   "vendorProject": "Validator",
+   "product": "Nu.Validator",
+   "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result"
+  },
+  {
+   "cveID": "CVE-2026-52728",
+   "vendorProject": "pluginsGLPI",
+   "product": "GenericObject",
+   "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into"
+  },
+  {
+   "cveID": "CVE-2020-15175",
+   "vendorProject": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess fi"
+  },
+  {
+   "cveID": "CVE-2026-149358",
+   "vendorProject": "CAREL",
+   "product": "boss Supervisors",
+   "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "dateAdded": "2026-12-29",
+   "dueDate": "2027-01-01",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successfu"
+  },
   {
    "cveID": "CVE-2026-152654",
    "vendorProject": "SonicWall",
@@ -114,48 +154,8 @@
    "dueDate": "2027-01-01",
    "knownRansomwareCampaignUse": "Unknown",
    "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
-  },
-  {
-   "cveID": "CVE-2026-146888",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2026-12-21",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled"
-  },
-  {
-   "cveID": "CVE-2026-146879",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2026-12-21",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferenci"
-  },
-  {
-   "cveID": "CVE-2026-146868",
-   "vendorProject": "Mitel",
-   "product": "MiCollab and MiVoice",
-   "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2026-12-21",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated"
-  },
-  {
-   "cveID": "CVE-2026-146859",
-   "vendorProject": "Mitel",
-   "product": "MiCollab",
-   "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2026-12-21",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary"
   }
  ],
  "tracked_crosscheck": [],
- "_updated": "2026-12-29T15:33:22Z"
+ "_updated": "2026-12-30T14:49:37Z"
 }

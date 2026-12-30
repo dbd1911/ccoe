@@ -4,6 +4,106 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9939-1",
+   "title": "Linux kernel (Real-time) vulnerabilities",
+   "published": "2026-12-30",
+   "cves": [
+    "CVE-2026-139420",
+    "CVE-2026-99433",
+    "CVE-2026-139077",
+    "CVE-2026-138981",
+    "CVE-2026-139494",
+    "CVE-2026-139104"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9939-1"
+  },
+  {
+   "id": "USN-9940-1",
+   "title": "Linux kernel (Real-time) vulnerabilities",
+   "published": "2026-12-30",
+   "cves": [
+    "CVE-2026-138992",
+    "CVE-2026-99685",
+    "CVE-2026-139035",
+    "CVE-2026-99520",
+    "CVE-2026-139027",
+    "CVE-2026-142812"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9940-1"
+  },
+  {
+   "id": "USN-9897-2",
+   "title": "Linux kernel (Real-time) vulnerabilities",
+   "published": "2026-12-30",
+   "cves": [
+    "CVE-2026-138992",
+    "CVE-2026-139035",
+    "CVE-2026-99520",
+    "CVE-2026-139027",
+    "CVE-2026-142812",
+    "CVE-2026-99433"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9897-2"
+  },
+  {
+   "id": "USN-9938-1",
+   "title": "Cry, Liquidsoap vulnerabilities",
+   "published": "2026-12-30",
+   "cves": [],
+   "url": "https://ubuntu.com/security/notices/USN-9938-1"
+  },
+  {
+   "id": "USN-9936-1",
+   "title": "Graphviz vulnerabilities",
+   "published": "2026-12-30",
+   "cves": [
+    "CVE-2025-71499",
+    "CVE-2025-71493",
+    "CVE-2025-71488",
+    "CVE-2025-71501",
+    "CVE-2025-71496",
+    "CVE-2025-71483"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9936-1"
+  },
+  {
+   "id": "USN-9935-1",
+   "title": "UKUI Control Center vulnerability",
+   "published": "2026-12-29",
+   "cves": [],
+   "url": "https://ubuntu.com/security/notices/USN-9935-1"
+  },
+  {
+   "id": "USN-9934-1",
+   "title": "cryptsetup vulnerabilities",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2026-33948",
+    "CVE-2026-154197",
+    "CVE-2026-154195"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9934-1"
+  },
+  {
+   "id": "USN-9927-1",
+   "title": "SQLite vulnerabilities",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2026-154739",
+    "CVE-2026-154740"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9927-1"
+  },
+  {
+   "id": "USN-9933-1",
+   "title": "HTCondor vulnerabilities",
+   "published": "2026-12-29",
+   "cves": [
+    "CVE-2025-30093"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9933-1"
+  },
+  {
    "id": "USN-9932-1",
    "title": "CharLS vulnerability",
    "published": "2026-12-29",
@@ -11,153 +111,79 @@
     "CVE-2026-160089"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9932-1"
-  },
-  {
-   "id": "USN-9931-1",
-   "title": "libjxl vulnerability",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2026-158231"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9931-1"
-  },
-  {
-   "id": "USN-9930-1",
-   "title": "rsyslog vulnerability",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2026-151656"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9930-1"
-  },
-  {
-   "id": "USN-9929-1",
-   "title": "curl regression",
-   "published": "2026-12-28",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-9929-1"
-  },
-  {
-   "id": "USN-8171-2",
-   "title": "Vim regression",
-   "published": "2026-12-28",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-8171-2"
-  },
-  {
-   "id": "USN-9064-3",
-   "title": "Pillow regression",
-   "published": "2026-12-28",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-9064-3"
-  },
-  {
-   "id": "USN-9888-4",
-   "title": "PHP regression",
-   "published": "2026-12-28",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-9888-4"
-  },
-  {
-   "id": "USN-9928-1",
-   "title": "Sudo vulnerabilities",
-   "published": "2026-12-28",
-   "cves": [
-    "CVE-2026-155025",
-    "CVE-2026-155918"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9928-1"
-  },
-  {
-   "id": "USN-9926-1",
-   "title": "Anacron vulnerability",
-   "published": "2026-12-25",
-   "cves": [
-    "CVE-2026-159651"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9926-1"
-  },
-  {
-   "id": "USN-9925-1",
-   "title": "Expat vulnerability",
-   "published": "2026-12-24",
-   "cves": [
-    "CVE-2026-154165"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9925-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-103103",
+   "cve": "CVE-2026-162399",
+   "severity": "important",
+   "public_date": "2026-12-30",
+   "description": "resource-agents: resource-agents: redis agent runs commands as root from Redis INFO output",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162399"
+  },
+  {
+   "cve": "CVE-2026-162382",
+   "severity": "moderate",
+   "public_date": "2026-12-30",
+   "description": "libqb: libqb: arbitrary file deletion through client-controlled ring buffer file paths",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162382"
+  },
+  {
+   "cve": "CVE-2026-162381",
+   "severity": "important",
+   "public_date": "2026-12-30",
+   "description": "libqb: libqb: file ownership takeover through the per-connection IPC directory in /dev/shm",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162381"
+  },
+  {
+   "cve": "CVE-2026-160303",
+   "severity": "important",
+   "public_date": "2026-12-30",
+   "description": "perl-mojolicious: Mojolicious: Unauthorized session access via shared backend cookie storage in proxy helpers",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-160303"
+  },
+  {
+   "cve": "CVE-2026-162394",
+   "severity": "important",
+   "public_date": "2026-12-30",
+   "description": "keylime: keylime: registrar allows unauthenticated overwrite of agent contact data and TLS certificate",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162394"
+  },
+  {
+   "cve": "CVE-2026-162293",
    "severity": "moderate",
    "public_date": "2026-12-29",
-   "description": "shim-unsigned-x64: shim-unsigned-aarch64: shim: MokManager stack overflow when GetVariable reuses DataSize from MokAuth into MokDelAuth",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-103103"
+   "description": "serialize-javascript: serialize-javascript: Denial of Service (DoS) via catastrophic regular expression backtracking",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162293"
   },
   {
-   "cve": "CVE-2026-160825",
-   "severity": "important",
-   "public_date": "2026-12-28",
-   "description": "pdf-reader: pdf-reader: Denial of Service via improper handling of compressed LZW data",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160825"
-  },
-  {
-   "cve": "CVE-2026-154398",
-   "severity": "important",
-   "public_date": "2026-12-28",
-   "description": "mod_perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-154398"
-  },
-  {
-   "cve": "CVE-2026-154397",
-   "severity": "important",
-   "public_date": "2026-12-28",
-   "description": "mod_perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-154397"
-  },
-  {
-   "cve": "CVE-2026-154396",
-   "severity": "important",
-   "public_date": "2026-12-28",
-   "description": "mod_perl: Apache2::Status: Perl code execution through B::Concise option injection (noh_b_terse)",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-154396"
-  },
-  {
-   "cve": "CVE-2026-151086",
-   "severity": "important",
-   "public_date": "2026-12-28",
-   "description": "mod_perl: heap buffer overflow in Apache2::RequestRec::read() with negative LENGTH",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-151086"
-  },
-  {
-   "cve": "CVE-2026-48841",
+   "cve": "CVE-2026-162284",
    "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "uriparser: uriparser: Unsafe memory allocation via query size calculation integer overflow",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-48841"
+   "public_date": "2026-12-29",
+   "description": "serialize-javascript: serialize-javascript: Denial of Service via improper HTML escaping in function serialization",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162284"
   },
   {
-   "cve": "CVE-2026-160641",
+   "cve": "CVE-2026-162270",
    "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "vim: Vim: Arbitrary command execution via unescaped import paths in filetype plugin",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160641"
+   "public_date": "2026-12-29",
+   "description": "glob: glob: Incorrect directory enumeration via unescaped special characters in directory names",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162270"
   },
   {
-   "cve": "CVE-2026-160593",
-   "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "vim: Vim: Arbitrary command execution via unescaped file names in netrw",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160593"
+   "cve": "CVE-2026-162249",
+   "severity": "low",
+   "public_date": "2026-12-29",
+   "description": "minimatch: minimatch: Unexpected pattern matching behavior via prototype manipulation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162249"
   },
   {
-   "cve": "CVE-2026-160592",
+   "cve": "CVE-2026-162102",
    "severity": "moderate",
-   "public_date": "2026-12-27",
-   "description": "vim: Vim: arbitrary command execution via improper directory name handling",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160592"
+   "public_date": "2026-12-29",
+   "description": "tar: node-tar: Unintended file extraction via malformed archive header parsing",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162102"
   }
  ],
- "_updated": "2026-12-29T15:33:22Z"
+ "_updated": "2026-12-30T14:49:37Z"
 }
