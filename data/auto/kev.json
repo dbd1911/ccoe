@@ -1,10 +1,90 @@
 {
  "source": "CISA Known Exploited Vulnerabilities Catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalogVersion": "2026.12.29",
- "dateReleased": "2026-12-29T17:48:43.0698Z",
- "total": 1874,
+ "catalogVersion": "2026.12.30",
+ "dateReleased": "2026-12-30T15:51:05.4745Z",
+ "total": 1882,
  "recent": [
+  {
+   "cveID": "CVE-2026-107105",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to b"
+  },
+  {
+   "cveID": "CVE-2026-149566",
+   "vendorProject": "Broadcom",
+   "product": "VMware vCenter",
+   "vulnerabilityName": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCe"
+  },
+  {
+   "cveID": "CVE-2026-13403",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-si"
+  },
+  {
+   "cveID": "CVE-2026-107101",
+   "vendorProject": "Trellix",
+   "product": "Trellix HX Console",
+   "vulnerabilityName": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and g"
+  },
+  {
+   "cveID": "CVE-2026-94182",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected appli"
+  },
+  {
+   "cveID": "CVE-2026-160616",
+   "vendorProject": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "vulnerabilityName": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings."
+  },
+  {
+   "cveID": "CVE-2026-160618",
+   "vendorProject": "PaperCut",
+   "product": "NG/MF",
+   "vulnerabilityName": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-13",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account."
+  },
+  {
+   "cveID": "CVE-2026-160619",
+   "vendorProject": "PaperCut",
+   "product": "MF",
+   "vulnerabilityName": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "dateAdded": "2026-12-30",
+   "dueDate": "2027-01-02",
+   "knownRansomwareCampaignUse": "Unknown",
+   "shortDescription": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
+  },
   {
    "cveID": "CVE-2026-161211",
    "vendorProject": "Validator",
@@ -74,88 +154,8 @@
    "dueDate": "2026-12-31",
    "knownRansomwareCampaignUse": "Unknown",
    "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application a"
-  },
-  {
-   "cveID": "CVE-2026-156442",
-   "vendorProject": "Quantum",
-   "product": "CatDV",
-   "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "dateAdded": "2026-12-23",
-   "dueDate": "2026-12-26",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity ove"
-  },
-  {
-   "cveID": "CVE-2026-156441",
-   "vendorProject": "Quantum",
-   "product": "CatDV",
-   "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "dateAdded": "2026-12-23",
-   "dueDate": "2026-12-26",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account t"
-  },
-  {
-   "cveID": "CVE-2026-125615",
-   "vendorProject": "Six Apart",
-   "product": "Movable Type",
-   "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-23",
-   "dueDate": "2026-12-26",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
-  },
-  {
-   "cveID": "CVE-2026-144980",
-   "vendorProject": "Six Apart",
-   "product": "Movable Type",
-   "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "dateAdded": "2026-12-23",
-   "dueDate": "2026-12-26",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
-  },
-  {
-   "cveID": "CVE-2026-138442",
-   "vendorProject": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "dateAdded": "2026-12-22",
-   "dueDate": "2026-12-25",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and "
-  },
-  {
-   "cveID": "CVE-2026-145459",
-   "vendorProject": "Apple",
-   "product": "iOS and iPadOS",
-   "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "dateAdded": "2026-12-22",
-   "dueDate": "2026-12-25",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution."
-  },
-  {
-   "cveID": "CVE-2026-152070",
-   "vendorProject": "Acronis",
-   "product": "Acronis Backup",
-   "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2027-01-01",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
-  },
-  {
-   "cveID": "CVE-2026-152079",
-   "vendorProject": "Acronis",
-   "product": "Acronis Backup",
-   "vulnerabilityName": "Acronis Backup OS Command Injection Vulnerability",
-   "dateAdded": "2026-12-18",
-   "dueDate": "2027-01-01",
-   "knownRansomwareCampaignUse": "Unknown",
-   "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
   }
  ],
  "tracked_crosscheck": [],
- "_updated": "2026-12-30T14:49:37Z"
+ "_updated": "2026-12-31T14:59:59Z"
 }

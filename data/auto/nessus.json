@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "616192",
-   "title": "SUSE SLES15: glibc / glibc-32bit / glibc-devel / glibc-devel-32bit / etc (SUSE-SU-2026:6287-1)",
-   "link": "https://www.tenable.com/plugins/nessus/616192",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617050",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161697",
+   "link": "https://www.tenable.com/plugins/nessus/617050",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616191",
-   "title": "SUSE SLES12 Security Update : perl-XML-LibXML (SUSE-SU-2026:6271-1)",
-   "link": "https://www.tenable.com/plugins/nessus/616191",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617049",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-160787",
+   "link": "https://www.tenable.com/plugins/nessus/617049",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616190",
-   "title": "SUSE SLES12: ImageMagick-config-6-SUSE / ImageMagick-config-6-upstream / etc (SUSE-SU-2026:6283-1)",
-   "link": "https://www.tenable.com/plugins/nessus/616190",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617048",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161703",
+   "link": "https://www.tenable.com/plugins/nessus/617048",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616189",
-   "title": "SUSE SLED15: grub2 / grub2-arm64-efi / grub2-i386-pc / grub2-powerpc-ieee1275 / etc (SUSE-SU-2026:6292-1)",
-   "link": "https://www.tenable.com/plugins/nessus/616189",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617047",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161633",
+   "link": "https://www.tenable.com/plugins/nessus/617047",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616188",
-   "title": "SUSE SLES15: ctdb / ldb-tools / libipa_hbac-devel / libipa_hbac0 / libldb-devel / etc (SUSE-SU-2026:6269-1)",
-   "link": "https://www.tenable.com/plugins/nessus/616188",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617046",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161689",
+   "link": "https://www.tenable.com/plugins/nessus/617046",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616187",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157685)",
-   "link": "https://www.tenable.com/plugins/nessus/616187",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617045",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161674",
+   "link": "https://www.tenable.com/plugins/nessus/617045",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616186",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157572)",
-   "link": "https://www.tenable.com/plugins/nessus/616186",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617044",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161335",
+   "link": "https://www.tenable.com/plugins/nessus/617044",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616185",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157573)",
-   "link": "https://www.tenable.com/plugins/nessus/616185",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617043",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161962",
+   "link": "https://www.tenable.com/plugins/nessus/617043",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616184",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157682)",
-   "link": "https://www.tenable.com/plugins/nessus/616184",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617042",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161937",
+   "link": "https://www.tenable.com/plugins/nessus/617042",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616183",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157451)",
-   "link": "https://www.tenable.com/plugins/nessus/616183",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617041",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161691",
+   "link": "https://www.tenable.com/plugins/nessus/617041",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616182",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157487)",
-   "link": "https://www.tenable.com/plugins/nessus/616182",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617040",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161870",
+   "link": "https://www.tenable.com/plugins/nessus/617040",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
-   "id": "616181",
-   "title": "Azure Linux 4.0 Security Update: kernel (CVE-2026-157684)",
-   "link": "https://www.tenable.com/plugins/nessus/616181",
-   "published": "Wed, 30 Dec 2026 00:00:00 GMT"
+   "id": "617039",
+   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162117",
+   "link": "https://www.tenable.com/plugins/nessus/617039",
+   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-30T14:49:37Z"
+ "_updated": "2026-12-31T14:59:59Z"
 }

@@ -4,6 +4,35 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9943-1",
+   "title": "libbluray vulnerability",
+   "published": "2026-12-31",
+   "cves": [
+    "CVE-2026-112282"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9943-1"
+  },
+  {
+   "id": "USN-9942-1",
+   "title": "SoX vulnerabilities",
+   "published": "2026-12-31",
+   "cves": [
+    "CVE-2026-129264",
+    "CVE-2026-111157"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9942-1"
+  },
+  {
+   "id": "USN-9941-1",
+   "title": "libtirpc vulnerabilities",
+   "published": "2026-12-31",
+   "cves": [
+    "CVE-2026-85977",
+    "CVE-2026-85231"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9941-1"
+  },
+  {
    "id": "USN-9939-1",
    "title": "Linux kernel (Real-time) vulnerabilities",
    "published": "2026-12-30",
@@ -83,107 +112,79 @@
     "CVE-2026-154195"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9934-1"
-  },
-  {
-   "id": "USN-9927-1",
-   "title": "SQLite vulnerabilities",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2026-154739",
-    "CVE-2026-154740"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9927-1"
-  },
-  {
-   "id": "USN-9933-1",
-   "title": "HTCondor vulnerabilities",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2025-30093"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9933-1"
-  },
-  {
-   "id": "USN-9932-1",
-   "title": "CharLS vulnerability",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2026-160089"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9932-1"
   }
  ],
  "redhat": [
   {
-   "cve": "CVE-2026-162399",
-   "severity": "important",
-   "public_date": "2026-12-30",
-   "description": "resource-agents: resource-agents: redis agent runs commands as root from Redis INFO output",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162399"
-  },
-  {
-   "cve": "CVE-2026-162382",
+   "cve": "CVE-2026-162914",
    "severity": "moderate",
-   "public_date": "2026-12-30",
-   "description": "libqb: libqb: arbitrary file deletion through client-controlled ring buffer file paths",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162382"
+   "public_date": "2026-12-31",
+   "description": "json: json: Application crash via input string mutation during parsing",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162914"
   },
   {
-   "cve": "CVE-2026-162381",
+   "cve": "CVE-2026-162896",
    "severity": "important",
-   "public_date": "2026-12-30",
-   "description": "libqb: libqb: file ownership takeover through the per-connection IPC directory in /dev/shm",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162381"
+   "public_date": "2026-12-31",
+   "description": "github.com/oauth2-proxy/oauth2-proxy: oauth2-proxy: OAuth2 Proxy: Authentication bypass via URL path parsing inconsistency",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162896"
   },
   {
-   "cve": "CVE-2026-160303",
-   "severity": "important",
-   "public_date": "2026-12-30",
-   "description": "perl-mojolicious: Mojolicious: Unauthorized session access via shared backend cookie storage in proxy helpers",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-160303"
-  },
-  {
-   "cve": "CVE-2026-162394",
-   "severity": "important",
-   "public_date": "2026-12-30",
-   "description": "keylime: keylime: registrar allows unauthenticated overwrite of agent contact data and TLS certificate",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162394"
-  },
-  {
-   "cve": "CVE-2026-162293",
-   "severity": "moderate",
-   "public_date": "2026-12-29",
-   "description": "serialize-javascript: serialize-javascript: Denial of Service (DoS) via catastrophic regular expression backtracking",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162293"
-  },
-  {
-   "cve": "CVE-2026-162284",
-   "severity": "moderate",
-   "public_date": "2026-12-29",
-   "description": "serialize-javascript: serialize-javascript: Denial of Service via improper HTML escaping in function serialization",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162284"
-  },
-  {
-   "cve": "CVE-2026-162270",
-   "severity": "moderate",
-   "public_date": "2026-12-29",
-   "description": "glob: glob: Incorrect directory enumeration via unescaped special characters in directory names",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162270"
-  },
-  {
-   "cve": "CVE-2026-162249",
+   "cve": "CVE-2026-162865",
    "severity": "low",
-   "public_date": "2026-12-29",
-   "description": "minimatch: minimatch: Unexpected pattern matching behavior via prototype manipulation",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162249"
+   "public_date": "2026-12-31",
+   "description": "keycloak-services: keycloak: disabled account enumeration via Organizations identity-first login flow",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162865"
   },
   {
-   "cve": "CVE-2026-162102",
+   "cve": "CVE-2026-162861",
+   "severity": "low",
+   "public_date": "2026-12-31",
+   "description": "keycloak-server-spi-private: keycloak: client update omitting clientId rewrites IdP role mappers to grant realm roles",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162861"
+  },
+  {
+   "cve": "CVE-2026-162848",
+   "severity": "low",
+   "public_date": "2026-12-31",
+   "description": "keycloak-services: keycloak: OIDC logout confirmation bypass via sid-less id_token_hint",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162848"
+  },
+  {
+   "cve": "CVE-2026-162802",
+   "severity": "low",
+   "public_date": "2026-12-30",
+   "description": "keycloak-services: keycloak: admin-only user profile attribute bypass via unmanagedAttributePolicy with scope selector",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162802"
+  },
+  {
+   "cve": "CVE-2026-162737",
    "severity": "moderate",
-   "public_date": "2026-12-29",
-   "description": "tar: node-tar: Unintended file extraction via malformed archive header parsing",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162102"
+   "public_date": "2026-12-30",
+   "description": "cryostat: cryostat: stored credential disclosure via discovery plugin callback URI",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162737"
+  },
+  {
+   "cve": "CVE-2026-162651",
+   "severity": "moderate",
+   "public_date": "2026-12-30",
+   "description": "resteasy-core: resteasy: fail-open authorization bypass when SecurityContext is null in RoleBasedSecurityFilter",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162651"
+  },
+  {
+   "cve": "CVE-2026-162588",
+   "severity": "important",
+   "public_date": "2026-12-30",
+   "description": "pdm: pdm: Arbitrary code execution via malicious project configuration file",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162588"
+  },
+  {
+   "cve": "CVE-2026-161750",
+   "severity": "low",
+   "public_date": "2026-12-30",
+   "description": "kernel: kernel: Denial of service via memory accounting leak in io_uring registered buffers",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-161750"
   }
  ],
- "_updated": "2026-12-30T14:49:37Z"
+ "_updated": "2026-12-31T14:59:59Z"
 }
