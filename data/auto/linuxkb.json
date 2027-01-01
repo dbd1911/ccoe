@@ -4,6 +4,34 @@
  "redhat_url": "https://access.redhat.com/security/security-updates/security-advisories",
  "ubuntu": [
   {
+   "id": "USN-9944-1",
+   "title": "Linux kernel (Raspberry Pi) vulnerabilities",
+   "published": "2026-12-31",
+   "cves": [
+    "CVE-2026-99655",
+    "CVE-2026-99938",
+    "CVE-2026-99452",
+    "CVE-2026-143257",
+    "CVE-2026-99850",
+    "CVE-2026-139063"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9944-1"
+  },
+  {
+   "id": "USN-9940-2",
+   "title": "Linux kernel (Raspberry Pi) vulnerabilities",
+   "published": "2026-12-31",
+   "cves": [
+    "CVE-2026-99655",
+    "CVE-2026-99938",
+    "CVE-2026-99452",
+    "CVE-2026-99463",
+    "CVE-2026-99580",
+    "CVE-2026-99850"
+   ],
+   "url": "https://ubuntu.com/security/notices/USN-9940-2"
+  },
+  {
    "id": "USN-9943-1",
    "title": "libbluray vulnerability",
    "published": "2026-12-31",
@@ -94,27 +122,37 @@
     "CVE-2025-71483"
    ],
    "url": "https://ubuntu.com/security/notices/USN-9936-1"
-  },
-  {
-   "id": "USN-9935-1",
-   "title": "UKUI Control Center vulnerability",
-   "published": "2026-12-29",
-   "cves": [],
-   "url": "https://ubuntu.com/security/notices/USN-9935-1"
-  },
-  {
-   "id": "USN-9934-1",
-   "title": "cryptsetup vulnerabilities",
-   "published": "2026-12-29",
-   "cves": [
-    "CVE-2026-33948",
-    "CVE-2026-154197",
-    "CVE-2026-154195"
-   ],
-   "url": "https://ubuntu.com/security/notices/USN-9934-1"
   }
  ],
  "redhat": [
+  {
+   "cve": "CVE-2026-163598",
+   "severity": "critical",
+   "public_date": "2026-12-31",
+   "description": "perl-cpanel-json-xs: perl-cpanel-json-xs: Memory corruption via crafted object deserialization",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-163598"
+  },
+  {
+   "cve": "CVE-2026-118862",
+   "severity": "important",
+   "public_date": "2026-12-31",
+   "description": "perl-JSON-PP: JSON::PP: Denial of Service via memory exhaustion in nested tagged values",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-118862"
+  },
+  {
+   "cve": "CVE-2026-146619",
+   "severity": "important",
+   "public_date": "2026-12-31",
+   "description": "galaxy-importer: arbitrary code execution during collection import documentation generation",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-146619"
+  },
+  {
+   "cve": "CVE-2026-162742",
+   "severity": "moderate",
+   "public_date": "2026-12-31",
+   "description": "svelte: Svelte: Cross-Site Scripting via improper event attribute handling",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-162742"
+  },
   {
    "cve": "CVE-2026-162914",
    "severity": "moderate",
@@ -156,35 +194,7 @@
    "public_date": "2026-12-30",
    "description": "keycloak-services: keycloak: admin-only user profile attribute bypass via unmanagedAttributePolicy with scope selector",
    "url": "https://access.redhat.com/security/cve/CVE-2026-162802"
-  },
-  {
-   "cve": "CVE-2026-162737",
-   "severity": "moderate",
-   "public_date": "2026-12-30",
-   "description": "cryostat: cryostat: stored credential disclosure via discovery plugin callback URI",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162737"
-  },
-  {
-   "cve": "CVE-2026-162651",
-   "severity": "moderate",
-   "public_date": "2026-12-30",
-   "description": "resteasy-core: resteasy: fail-open authorization bypass when SecurityContext is null in RoleBasedSecurityFilter",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162651"
-  },
-  {
-   "cve": "CVE-2026-162588",
-   "severity": "important",
-   "public_date": "2026-12-30",
-   "description": "pdm: pdm: Arbitrary code execution via malicious project configuration file",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-162588"
-  },
-  {
-   "cve": "CVE-2026-161750",
-   "severity": "low",
-   "public_date": "2026-12-30",
-   "description": "kernel: kernel: Denial of service via memory accounting leak in io_uring registered buffers",
-   "url": "https://access.redhat.com/security/cve/CVE-2026-161750"
   }
  ],
- "_updated": "2026-12-31T14:59:59Z"
+ "_updated": "2027-01-01T15:29:54Z"
 }

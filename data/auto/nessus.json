@@ -3,77 +3,77 @@
  "source_url": "https://www.tenable.com/plugins/newest",
  "items": [
   {
-   "id": "617050",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161697",
-   "link": "https://www.tenable.com/plugins/nessus/617050",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617348",
+   "title": "SUSE SLES12: krb5 / krb5-32bit / krb5-client / krb5-devel / krb5-doc / etc (SUSE-SU-2026:6314-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617348",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617049",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-160787",
-   "link": "https://www.tenable.com/plugins/nessus/617049",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617347",
+   "title": "SUSE SLED15: gimp / gimp-devel / gimp-lang / gimp-plugin-aa / libgimp-2_0-0 / etc (SUSE-SU-2026:6316-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617347",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617048",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161703",
-   "link": "https://www.tenable.com/plugins/nessus/617048",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617346",
+   "title": "SUSE SLED15 / SLES15 Security Update : psqlODBC (SUSE-SU-2026:6328-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617346",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617047",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161633",
-   "link": "https://www.tenable.com/plugins/nessus/617047",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617345",
+   "title": "SUSE SLES15 Security Update : kubernetes1.26 (SUSE-SU-2026:6326-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617345",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617046",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161689",
-   "link": "https://www.tenable.com/plugins/nessus/617046",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617344",
+   "title": "SUSE SLED15: libsqlite3-0 / libsqlite3-0-32bit / sqlite3 / sqlite3-devel / etc (SUSE-SU-2026:6309-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617344",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617045",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161674",
-   "link": "https://www.tenable.com/plugins/nessus/617045",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617342",
+   "title": "SUSE SLED15 / SLES15 Security Update : perl-Net-SSLeay (SUSE-SU-2026:6310-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617342",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617044",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161335",
-   "link": "https://www.tenable.com/plugins/nessus/617044",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617341",
+   "title": "SUSE SLED15 / SLES15 Security Update : python-soupsieve (SUSE-SU-2026:6307-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617341",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617043",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161962",
-   "link": "https://www.tenable.com/plugins/nessus/617043",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617340",
+   "title": "SUSE SLES15 Security Update : haproxy (SUSE-SU-2026:6311-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617340",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617042",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161937",
-   "link": "https://www.tenable.com/plugins/nessus/617042",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617339",
+   "title": "SUSE SLES15 Security Update : gtk-vnc (SUSE-SU-2026:6315-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617339",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617041",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161691",
-   "link": "https://www.tenable.com/plugins/nessus/617041",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617338",
+   "title": "SUSE SLES15: grub2 / grub2-arm64-efi / grub2-i386-pc / grub2-powerpc-ieee1275 / etc (SUSE-SU-2026:6323-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617338",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617040",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-161870",
-   "link": "https://www.tenable.com/plugins/nessus/617040",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617337",
+   "title": "SUSE SLES15 Security Update : valkey (SUSE-SU-2026:6308-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617337",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   {
-   "id": "617039",
-   "title": "Linux Distros Unpatched Vulnerability : CVE-2026-162117",
-   "link": "https://www.tenable.com/plugins/nessus/617039",
-   "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+   "id": "617336",
+   "title": "SUSE SLES12: gtk-vnc-devel / gtk-vnc2-devel / libgtk-vnc-1_0-0 / etc (SUSE-SU-2026:6319-1)",
+   "link": "https://www.tenable.com/plugins/nessus/617336",
+   "published": "Fri, 01 Jan 2027 00:00:00 GMT"
   }
  ],
- "_updated": "2026-12-31T14:59:59Z"
+ "_updated": "2027-01-01T15:29:54Z"
 }
